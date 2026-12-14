@@ -3,8 +3,6 @@
 // from the Jekyll research.md; anything still to be written is a visible
 // TODO. Figures are added one at a time with <Figure> as Vedant picks them.
 import Base from "../layouts/Base.astro";
-import Cites from "../components/Cites.astro";
-import papers from "../data/research-papers";
 ---
 
 <Base title="Research">
@@ -21,7 +19,6 @@ import papers from "../data/research-papers";
   <section id="dark-matter">
     <h2>Dark Matter Detectors around the Milky Way</h2>
     <p class="todo">TODO: your text</p>
-    <Cites papers={papers.darkMatter} />
   </section>
 
   <section id="evolution">
@@ -32,14 +29,12 @@ import papers from "../data/research-papers";
       Clouds. As a central part of my PhD, I designed and executed a tailor-made spectroscopic survey to obtain detailed
       measurements of hundreds of these distant stars, building an all-sky dataset to understand the outer galaxy.
     </p>
-    <Cites papers={papers.outskirts} />
     <p>
       The Gaia space observatory has revolutionized our understanding of the Milky Way with 3D positions, velocities,
       and low-resolution spectroscopy of millions of stars. I have extensively worked on extracting scientific
       information from this rich dataset, and using its unprecedented size and fidelity to trace the formation history
       of our Galaxy.
     </p>
-    <Cites papers={papers.gaia} />
   </section>
 
   <section id="instrumentation">
@@ -52,7 +47,6 @@ import papers from "../data/research-papers";
       I play a leading role across all parts of the Via collaboration from designing the instrument to developing our
       scientific results.
     </p>
-    <Cites papers={papers.instrumentation} />
   </section>
 
   <section id="stellar">
@@ -64,6 +58,5 @@ import papers from "../data/research-papers";
       <a href="https://zakamska.johnshopkins.edu/">Nadia Zakamska</a>, and have continued to mentor students on a
       variety of projects related to white dwarf physics and double white dwarf binaries.
     </p>
-    <Cites papers={papers.stellar} />
   </section>
 </Base>
