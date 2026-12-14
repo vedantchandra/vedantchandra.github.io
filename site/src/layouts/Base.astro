@@ -1,0 +1,46 @@
+---
+import "../styles/site.css";
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+// No default description: the old one in _config.yml was AI-written, and all
+// visitor-facing text here must be Vedant's own (see CLAUDE.md).
+const { title, description } = Astro.props;
+
+const pageTitle = title ? `${title} — Vedant Chandra` : "Vedant Chandra";
+const path = Astro.url.pathname.replace(/\/$/, "") || "/";
+
+const nav = [
+  { href: "/", label: "About" },
+  { href: "/research", label: "Research" },
+  { href: "/publications", label: "Publications" },
+  { href: "https://vedantchandra.com/assets/cv.pdf", label: "CV" },
+];
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{pageTitle}</title>
+    {description && <meta name="description" content={description} />}
+    <link rel="icon" href="data:," />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="site-name" href="/">Vedant Chandra</a>
+      <nav>
+        {nav.map(({ href, label }) => (
+          <a href={href} aria-current={href === path ? "page" : undefined}>{label}</a>
+        ))}
+      </nav>
+    </header>
+    <main>
+      <slot />
+    </main>
+  </body>
+</html>

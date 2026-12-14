@@ -1,0 +1,26 @@
+---
+// One figure slot: an image, a movie, or (with neither) a marked placeholder.
+import type { ImageMetadata } from "astro";
+import { Image } from "astro:assets";
+
+interface Props {
+  image?: ImageMetadata;
+  video?: string; // path under public/, e.g. "/movies/reflex.mp4"
+  poster?: string;
+  alt?: string;
+  caption?: string;
+}
+
+const { image, video, poster, alt = "TODO: your text", caption } = Astro.props;
+---
+
+<figure>
+  {image ? (
+    <Image src={image} alt={alt} widths={[672, 1008, 1344]} sizes="(max-width: 44rem) 100vw, 42rem" />
+  ) : video ? (
+    <video src={video} poster={poster} controls preload="metadata" playsinline></video>
+  ) : (
+    <div class="figure-todo">TODO: figure or movie</div>
+  )}
+  {caption ? <figcaption set:html={caption} /> : <figcaption class="todo">TODO: caption</figcaption>}
+</figure>

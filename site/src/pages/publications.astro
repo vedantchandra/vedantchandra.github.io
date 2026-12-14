@@ -1,0 +1,51 @@
+---
+// Mirrors the CV's publication sections. The lists come from
+// src/data/publications.json, written by cv/pubs/build_pubs.py (`make
+// cv-pubs`); fix entries in cv/pubs/overrides.yaml, never here. Headings,
+// the summary line and the advisee note are the CV's own wording.
+import Base from "../layouts/Base.astro";
+import data from "../data/publications.json";
+
+type Pub = (typeof data.sections.lead)[number];
+
+const sections: { key: keyof typeof data.sections; heading: string }[] = [
+  { key: "lead", heading: "Lead-Author Publications" },
+  { key: "colead", heading: "Publications as Co-Lead or Supervising Author" },
+  { key: "other", heading: "Co-Authored Publications" },
+  { key: "otherpubs", heading: "Other Publications" },
+];
+
+const { total, lead, colead, hindex } = data.counts;
+
+// One string per entry: with compressHTML off (astro.config.mjs), markup split
+// over lines would put a space before every comma. Names arrive HTML-escaped.
+const authors = (p: Pub) =>
+  p.authors
+    .map((a) => (a.me ? `<strong>${a.name}</strong>` : a.name) + (a.advisee ? "*" : ""))
+    .join(p.authors.length === 2 && !p.etal ? " &amp; " : ", ") + (p.etal ?? "");
+---
+
+<Base title="Publications">
+  <h1>Publications</h1>
+
+  <p>
+    {total} publications, {lead} as lead author, {colead} as second/supervising author; <i>h</i>-index = {hindex}
+    (<a href={data.library}>SciX Library</a>)
+  </p>
+  <p>Project advisees are highlighted with an asterisk*</p>
+
+  {sections.map(({ key, heading }) => (
+    <section id={key}>
+      <h2>{heading}</h2>
+      <ol class="pubs" reversed>
+        {(data.sections[key] as Pub[]).map((p) => (
+          <li>
+            <span set:html={authors(p)} /> ({p.year})<br />
+            “<span set:html={p.title} />”<br />
+            <i>{p.url ? <a href={p.url} set:html={p.venue} /> : <span set:html={p.venue} />}</i>
+          </li>
+        ))}
+      </ol>
+    </section>
+  ))}
+</Base>

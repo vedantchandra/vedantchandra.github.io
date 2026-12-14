@@ -1,0 +1,187 @@
+/* Crimson Text, the same face as the CV (copied from cv/fonts/). */
+@font-face {
+  font-family: "Crimson Text";
+  src: url("/fonts/CrimsonText-Roman.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Crimson Text";
+  src: url("/fonts/CrimsonText-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Crimson Text";
+  src: url("/fonts/CrimsonText-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --text: #1b1b1b;
+  --muted: #5e5e5e;
+  --bg: #ffffff;
+  --link: #1d5ea8;
+  --rule: #dcdcdc;
+  --measure: 42rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #e4e4e4;
+    --muted: #a3a3a3;
+    --bg: #161616;
+    --link: #8db8f2;
+    --rule: #383838;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0 1rem 4rem;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Crimson Text", Georgia, serif;
+  font-size: 1.25rem; /* Crimson Text sets small */
+  line-height: 1.55;
+}
+
+a {
+  color: var(--link);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
+}
+
+.site-header {
+  max-width: var(--measure);
+  margin: 0 auto 2.5rem;
+  padding: 1.5rem 0 0.75rem;
+  border-bottom: 1px solid var(--rule);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+}
+
+.site-name {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.site-header nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.25rem;
+}
+
+.site-header nav a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.site-header nav a:hover,
+.site-header nav a[aria-current="page"] {
+  text-decoration: underline;
+}
+
+main {
+  max-width: var(--measure);
+  margin: 0 auto;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+h2 {
+  font-size: 1.6rem;
+  margin: 2.5rem 0 0.75rem;
+}
+
+p,
+ul {
+  margin: 0 0 1rem;
+}
+
+figure {
+  margin: 0 0 2rem;
+}
+
+figure img,
+figure video {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+figcaption {
+  margin-top: 0.4rem;
+  color: var(--muted);
+  font-size: 1rem;
+  font-style: italic;
+}
+
+.portrait {
+  float: right;
+  width: 9.5rem;
+  height: auto;
+  margin: 0.35rem 0 1rem 1.5rem;
+}
+
+@media (max-width: 30rem) {
+  .portrait {
+    width: 7rem;
+    margin-left: 1rem;
+  }
+}
+
+.contact {
+  list-style: none;
+  padding: 0;
+}
+
+/* Placeholders for text and figures Vedant has yet to supply. Loud on purpose,
+   so nothing unfinished can be mistaken for content. */
+.todo,
+.figure-todo {
+  color: #b3261e;
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 0.9rem;
+  font-style: normal;
+}
+
+.figure-todo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 16 / 9;
+  border: 1px dashed currentColor;
+}
+
+.pubs {
+  padding-left: 2.25rem;
+}
+
+.pubs li {
+  margin-bottom: 0.9rem;
+}
