@@ -1,0 +1,19 @@
+---
+// A centred line of short citations under a paragraph, each linking to SciX.
+import { cite } from "../lib/cite";
+
+interface Props {
+  papers: string[]; // bibcodes
+}
+
+// Built as one string: with compressHTML off, markup split over lines would
+// add stray spaces around the separators.
+// Oldest first, so a/b suffixes read in order.
+const html = Astro.props.papers
+  .map(cite)
+  .sort((a, b) => a.date.localeCompare(b.date))
+  .map(({ label, url }) => `<a href="${url}">${label}</a>`)
+  .join(" · ");
+---
+
+<p class="cites" set:html={html} />

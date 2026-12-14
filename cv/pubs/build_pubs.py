@@ -409,8 +409,14 @@ def render_manual(m):
 
 def web_record(doc, cfg, warn):
     shown, etal = author_list(doc["author"], cfg)
+    first = cfg.get("name_fixes", {}).get(doc["author"][0], doc["author"][0])
     return {
         "bibcode": doc["bibcode"],
+        # For short citations ("Chiu+26"): ADS's surname field, so multi-word
+        # surnames ("Adams Redai") survive, and the date to order a/b by.
+        "surname": html.escape(first.split(",")[0].strip(), quote=False),
+        "pubdate": doc.get("pubdate") or f"{doc['year']}-00-00",
+        "first_advisee": shown[0][2],
         "url": ABS.format(doc["bibcode"]),
         "year": str(cfg.get("year_overrides", {}).get(doc["bibcode"],
                                                      doc["year"])),
@@ -429,6 +435,9 @@ def web_manual(m):
         etal = ", " + parts.pop()
     return {
         "bibcode": None,
+        "surname": html.escape(parts[0].split()[-1], quote=False),
+        "pubdate": f"{m['year']}-00-00",
+        "first_advisee": False,
         "url": m.get("url"),
         "year": str(m["year"]),
         "title": html.escape(m["title"], quote=False),

@@ -11,6 +11,9 @@
   "lead": [
    {
     "bibcode": "2026arXiv261000456C",
+    "surname": "Chandra",
+    "pubdate": "2026-09-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2026arXiv261000456C/abstract",
     "year": "2026",
     "title": "Which Milky Way Streams Make the Best Dark Matter Detectors?",
@@ -36,6 +39,9 @@
    },
    {
     "bibcode": "2026ApJ..1000..283C",
+    "surname": "Chandra",
+    "pubdate": "2026-04-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2026ApJ..1000..283C/abstract",
     "year": "2026",
     "title": "Mapping the Distant and Metal-poor Milky Way with SDSS-V",
@@ -61,6 +67,9 @@
    },
    {
     "bibcode": "2025ApJ...988..156C",
+    "surname": "Chandra",
+    "pubdate": "2025-08-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2025ApJ...988..156C/abstract",
     "year": "2025",
     "title": "All-sky Kinematics of the Distant Halo: The Reflex Response to the LMC",
@@ -86,6 +95,9 @@
    },
    {
     "bibcode": "2024ApJ...972..112C",
+    "surname": "Chandra",
+    "pubdate": "2024-09-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2024ApJ...972..112C/abstract",
     "year": "2024",
     "title": "The Three-phase Evolution of the Milky Way",
@@ -111,6 +123,9 @@
    },
    {
     "bibcode": "2023ApJ...956..110C",
+    "surname": "Chandra",
+    "pubdate": "2023-10-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2023ApJ...956..110C/abstract",
     "year": "2023",
     "title": "Discovery of the Magellanic Stellar Stream Out to 100 kpc",
@@ -136,6 +151,9 @@
    },
    {
     "bibcode": "2023ApJ...951...26C",
+    "surname": "Chandra",
+    "pubdate": "2023-07-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2023ApJ...951...26C/abstract",
     "year": "2023",
     "title": "Distant Echoes of the Milky Way's Last Major Merger",
@@ -161,6 +179,9 @@
    },
    {
     "bibcode": "2022ApJ...940..127C",
+    "surname": "Chandra",
+    "pubdate": "2022-12-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2022ApJ...940..127C/abstract",
     "year": "2022",
     "title": "A Ghost in Boötes: The Least-Luminous Disrupted Dwarf Galaxy",
@@ -186,6 +207,9 @@
    },
    {
     "bibcode": "2022MNRAS.512.6122C",
+    "surname": "Chandra",
+    "pubdate": "2022-06-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2022MNRAS.512.6122C/abstract",
     "year": "2022",
     "title": "The SN Ia runaway LP 398-9: detection of circumstellar material and surface rotation",
@@ -211,6 +235,9 @@
    },
    {
     "bibcode": "2021ApJ...921..160C",
+    "surname": "Chandra",
+    "pubdate": "2021-11-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2021ApJ...921..160C/abstract",
     "year": "2021",
     "title": "A 99 minute Double-lined White Dwarf Binary from SDSS-V",
@@ -236,6 +263,9 @@
    },
    {
     "bibcode": "2021AJ....161..197C",
+    "surname": "Chandra",
+    "pubdate": "2021-04-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2021AJ....161..197C/abstract",
     "year": "2021",
     "title": "Searching for Low-mass Population III Stars Disguised as White Dwarfs",
@@ -256,6 +286,9 @@
    },
    {
     "bibcode": "2020MNRAS.497.2688C",
+    "surname": "Chandra",
+    "pubdate": "2020-09-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2020MNRAS.497.2688C/abstract",
     "year": "2020",
     "title": "Computational tools for the spectroscopic analysis of white dwarfs",
@@ -286,6 +319,9 @@
    },
    {
     "bibcode": "2020ApJ...899..146C",
+    "surname": "Chandra",
+    "pubdate": "2020-08-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2020ApJ...899..146C/abstract",
     "year": "2020",
     "title": "A Gravitational Redshift Measurement of the White Dwarf Mass-Radius Relation",
@@ -318,6 +354,9 @@
   "colead": [
    {
     "bibcode": "2026arXiv261217249N",
+    "surname": "Nibauer",
+    "pubdate": "2026-12-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2026arXiv261217249N/abstract",
     "year": "2026",
     "title": "Phase-Space Shells from the Milky Way's Last Major Merger",
@@ -338,6 +377,9 @@
    },
    {
     "bibcode": "2026arXiv261200209C",
+    "surname": "Chiu",
+    "pubdate": "2026-11-00",
+    "first_advisee": true,
     "url": "https://scixplorer.org/abs/2026arXiv261200209C/abstract",
     "year": "2026",
     "title": "New Angles on the Milky Way: Weighing the Galaxy's Stellar Mass in Chemistry-Orbit Space",
@@ -363,6 +405,9 @@
    },
    {
     "bibcode": "2026arXiv260618332V",
+    "surname": "Via Collaboration",
+    "pubdate": "2026-06-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2026arXiv260618332V/abstract",
     "year": "2026",
     "title": "The Via Project: Overview of the Science, Instrument, and Survey",
@@ -378,6 +423,9 @@
    },
    {
     "bibcode": "2026NatAs..10..842J",
+    "surname": "Ji",
+    "pubdate": "2026-06-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2026NatAs..10..842J/abstract",
     "year": "2026",
     "title": "A nearly pristine star from the Large Magellanic Cloud",
@@ -403,6 +451,9 @@
    },
    {
     "bibcode": "2026ApJ..1002L..41A",
+    "surname": "Adams Redai",
+    "pubdate": "2026-05-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2026ApJ..1002L..41A/abstract",
     "year": "2026",
     "title": "An Ancient Brown Dwarf Transiting a Metal-poor Thick-disk Star",
@@ -428,6 +479,9 @@
    },
    {
     "bibcode": "2026ApJ..1002..207A",
+    "surname": "Pallathadka",
+    "pubdate": "2026-05-00",
+    "first_advisee": true,
     "url": "https://scixplorer.org/abs/2026ApJ..1002..207A/abstract",
     "year": "2026",
     "title": "Double White Dwarf Binaries in SDSS-V DR19: A Catalog of DA White Dwarf Binaries and Constraints on the Binary Population",
@@ -453,6 +507,9 @@
    },
    {
     "bibcode": "2026ApJ..1000L..44L",
+    "surname": "Lucey",
+    "pubdate": "2026-04-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2026ApJ..1000L..44L/abstract",
     "year": "2026",
     "title": "Discovery of the First Five Carbon-enhanced Metal-poor Stars in the LMC",
@@ -478,6 +535,9 @@
    },
    {
     "bibcode": "2026ApJ...999..251A",
+    "surname": "Pallathadka",
+    "pubdate": "2026-03-00",
+    "first_advisee": true,
     "url": "https://scixplorer.org/abs/2026ApJ...999..251A/abstract",
     "year": "2026",
     "title": "Double White Dwarf Binaries in SDSS-V DR19: The Discovery of a Rare DA+DQ White Dwarf Binary with a 31 hr Orbital Period",
@@ -503,6 +563,9 @@
    },
    {
     "bibcode": "2025ApJ...989...24C",
+    "surname": "Crumpler",
+    "pubdate": "2025-08-00",
+    "first_advisee": true,
     "url": "https://scixplorer.org/abs/2025ApJ...989...24C/abstract",
     "year": "2025",
     "title": "A Large Catalog of DA White Dwarf Characteristics Using SDSS and Gaia Observations",
@@ -528,6 +591,9 @@
    },
    {
     "bibcode": "2025arXiv250411687A",
+    "surname": "Aganze",
+    "pubdate": "2025-04-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2025arXiv250411687A/abstract",
     "year": "2025",
     "title": "The Cocytos Stream: A Disrupted Globular Cluster from our Last Major Merger?",
@@ -553,6 +619,9 @@
    },
    {
     "bibcode": "2025OJAp....8E..16Z",
+    "surname": "Zaritsky",
+    "pubdate": "2025-02-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2025OJAp....8E..16Z/abstract",
     "year": "2025",
     "title": "Untangling Magellanic Streams",
@@ -578,6 +647,9 @@
    },
    {
     "bibcode": "2024ApJ...977..237C",
+    "surname": "Crumpler",
+    "pubdate": "2024-12-00",
+    "first_advisee": true,
     "url": "https://scixplorer.org/abs/2024ApJ...977..237C/abstract",
     "year": "2024",
     "title": "Detection of the Temperature Dependence of the White Dwarf Mass–Radius Relation with Gravitational Redshifts",
@@ -603,6 +675,9 @@
    },
    {
     "bibcode": "2024ApJ...975..293R",
+    "surname": "Rix",
+    "pubdate": "2024-11-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2024ApJ...975..293R/abstract",
     "year": "2024",
     "title": "The Extremely Metal-rich Knot of Stars at the Heart of the Galaxy",
@@ -628,6 +703,9 @@
    },
    {
     "bibcode": "2024ApJ...968...42A",
+    "surname": "Pallathadka",
+    "pubdate": "2024-06-00",
+    "first_advisee": true,
     "url": "https://scixplorer.org/abs/2024ApJ...968...42A/abstract",
     "year": "2024",
     "title": "Discovery of a Proto–White Dwarf with a Massive Unseen Companion",
@@ -653,6 +731,9 @@
    },
    {
     "bibcode": "2024ApJ...963...17A",
+    "surname": "Arseneau",
+    "pubdate": "2024-03-00",
+    "first_advisee": true,
     "url": "https://scixplorer.org/abs/2024ApJ...963...17A/abstract",
     "year": "2024",
     "title": "Measuring the Mass–Radius Relation of White Dwarfs Using Wide Binaries",
@@ -678,6 +759,9 @@
    },
    {
     "bibcode": "2022ApJ...941...45R",
+    "surname": "Rix",
+    "pubdate": "2022-12-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2022ApJ...941...45R/abstract",
     "year": "2022",
     "title": "The Poor Old Heart of the Milky Way",
@@ -703,6 +787,9 @@
    },
    {
     "bibcode": "2021ApJ...923L..34B",
+    "surname": "Bauer",
+    "pubdate": "2021-12-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2021ApJ...923L..34B/abstract",
     "year": "2021",
     "title": "Masses of White Dwarf Binary Companions to Type Ia Supernovae Measured from Runaway Velocities",
@@ -735,6 +822,9 @@
   "other": [
    {
     "bibcode": "2026arXiv261215636T",
+    "surname": "Tavangar",
+    "pubdate": "2026-12-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2026arXiv261215636T/abstract",
     "year": "2026",
     "title": "A spur enters the fray: a new off-track feature in ATLAS–Aliqa Uma from Gaia DR4 and DES",
@@ -760,6 +850,9 @@
    },
    {
     "bibcode": "2026arXiv261211680W",
+    "surname": "Wagg",
+    "pubdate": "2026-12-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2026arXiv261211680W/abstract",
     "year": "2026",
     "title": "Gaia BH15: an ancient, massive, proto-Milky Way black hole",
@@ -785,6 +878,9 @@
    },
    {
     "bibcode": "2026arXiv261202665A",
+    "surname": "Adams Redai",
+    "pubdate": "2026-12-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2026arXiv261202665A/abstract",
     "year": "2026",
     "title": "Metal-Poor but Water-Rich: The Protoplanetary Disks of α-Enhanced Stars",
@@ -810,6 +906,9 @@
    },
    {
     "bibcode": "2026arXiv261137681A",
+    "surname": "Almeida",
+    "pubdate": "2026-11-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2026arXiv261137681A/abstract",
     "year": "2026",
     "title": "Population Mixture Modeling of the Small Magellanic Cloud",
@@ -835,6 +934,9 @@
    },
    {
     "bibcode": "2026ApJS..287....5M",
+    "surname": "Medan",
+    "pubdate": "2026-11-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2026ApJS..287....5M/abstract",
     "year": "2026",
     "title": "BOSS-CLAM: Utilizing a Constrained Linear Absorption Model to Infer Stellar Parameters from BOSS Spectra",
@@ -860,6 +962,9 @@
    },
    {
     "bibcode": "2026ApJ..1009...94D",
+    "surname": "Ding",
+    "pubdate": "2026-10-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2026ApJ..1009...94D/abstract",
     "year": "2026",
     "title": "Probing the Initial Mass Function in the Early Universe: Direct Measurements in the Boötes I Ultrafaint Dwarf Galaxy with JWST/NIRCam",
@@ -885,6 +990,9 @@
    },
    {
     "bibcode": "2026MNRAS.550g1254B",
+    "surname": "Brooks",
+    "pubdate": "2026-08-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2026MNRAS.550g1254B/abstract",
     "year": "2026",
     "title": "The Milky Way–Large Magellanic Cloud interaction with simulation-based inference",
@@ -910,6 +1018,9 @@
    },
    {
     "bibcode": "2026MNRAS.550g1157B",
+    "surname": "Bayer",
+    "pubdate": "2026-08-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2026MNRAS.550g1157B/abstract",
     "year": "2026",
     "title": "Tracing the very early disruption of the Sagittarius dwarf galaxy in the distant Milky Way halo",
@@ -935,6 +1046,9 @@
    },
    {
     "bibcode": "2026ApJ..1006..217A",
+    "surname": "Arseneau",
+    "pubdate": "2026-08-00",
+    "first_advisee": true,
     "url": "https://scixplorer.org/abs/2026ApJ..1006..217A/abstract",
     "year": "2026",
     "title": "An Ultramassive White Dwarf with a Likely Oxygen–Neon Core",
@@ -960,6 +1074,9 @@
    },
    {
     "bibcode": "2026arXiv260726149S",
+    "surname": "SDSS Collaboration",
+    "pubdate": "2026-07-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2026arXiv260726149S/abstract",
     "year": "2026",
     "title": "The Twentieth Data Release of the Sloan Digital Sky Survey: First All-Sky BOSS Spectra, eROSITA-SDSS-V Mapper Coordinated Observations, and a Preview of the Local Volume Mapper",
@@ -985,6 +1102,9 @@
    },
    {
     "bibcode": "2026MNRAS.549ag926B",
+    "surname": "Brooks",
+    "pubdate": "2026-07-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2026MNRAS.549ag926B/abstract",
     "year": "2026",
     "title": "Quantifying the Milky Way, LMC and their interaction using all-sky kinematics of outer halo stars",
@@ -1010,6 +1130,9 @@
    },
    {
     "bibcode": "2026ApJS..285....9S",
+    "surname": "SDSS Collaboration",
+    "pubdate": "2026-07-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2026ApJS..285....9S/abstract",
     "year": "2026",
     "title": "The Nineteenth Data Release of the Sloan Digital Sky Survey",
@@ -1035,6 +1158,9 @@
    },
    {
     "bibcode": "2026OJAp....964326E",
+    "surname": "El-Badry",
+    "pubdate": "2026-06-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2026OJAp....964326E/abstract",
     "year": "2026",
     "title": "A systematic survey for hypervelocity runaways from thermonuclear supernovae",
@@ -1060,6 +1186,9 @@
    },
    {
     "bibcode": "2026ApJ..1003..188P",
+    "surname": "Phillips",
+    "pubdate": "2026-06-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2026ApJ..1003..188P/abstract",
     "year": "2026",
     "title": "The Binary Properties of Stellar Streams Are Set by Cluster Dynamics",
@@ -1085,6 +1214,9 @@
    },
    {
     "bibcode": "2026AJ....171..235T",
+    "surname": "Thai",
+    "pubdate": "2026-04-00",
+    "first_advisee": true,
     "url": "https://scixplorer.org/abs/2026AJ....171..235T/abstract",
     "year": "2026",
     "title": "Evaluating Classifications of Extremely Metal-poor Candidates Selected from Gaia XP Spectra",
@@ -1110,6 +1242,9 @@
    },
    {
     "bibcode": "2026ApJ..1000..151C",
+    "surname": "Cohen",
+    "pubdate": "2026-03-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2026ApJ..1000..151C/abstract",
     "year": "2026",
     "title": "The Stellar Initial Mass Function down To 0.16 M<sub>⊙</sub> toward the Small Magellanic Cloud",
@@ -1135,6 +1270,9 @@
    },
    {
     "bibcode": "2026AJ....171...52K",
+    "surname": "Kollmeier",
+    "pubdate": "2026-01-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2026AJ....171...52K/abstract",
     "year": "2026",
     "title": "Sloan Digital Sky Survey. V. Pioneering Panoptic Spectroscopy",
@@ -1160,6 +1298,9 @@
    },
    {
     "bibcode": "2025PASP..137j4103S",
+    "surname": "Shariat",
+    "pubdate": "2025-10-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2025PASP..137j4103S/abstract",
     "year": "2025",
     "title": "Wide Binaries in an Ultra-faint Dwarf Galaxy: Discovery, Population Modeling, and A Nail in the Coffin of Primordial black hole Dark Matter",
@@ -1185,6 +1326,9 @@
    },
    {
     "bibcode": "2025ApJ...991..190A",
+    "surname": "Arseneau",
+    "pubdate": "2025-10-00",
+    "first_advisee": true,
     "url": "https://scixplorer.org/abs/2025ApJ...991..190A/abstract",
     "year": "2025",
     "title": "Resolution-corrected White Dwarf Gravitational Redshifts Validate Fifth-generation Sloan Digital Sky Survey Wavelength Calibration and Enable Accurate Mass–Radius Tests",
@@ -1210,6 +1354,9 @@
    },
    {
     "bibcode": "2025PASP..137i4202N",
+    "surname": "Nagarajan",
+    "pubdate": "2025-09-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2025PASP..137i4202N/abstract",
     "year": "2025",
     "title": "A Spectroscopic Search for Dormant Black Holes in Low-metallicity Binaries",
@@ -1235,6 +1382,9 @@
    },
    {
     "bibcode": "2025MNRAS.542..560B",
+    "surname": "Byström",
+    "pubdate": "2025-09-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2025MNRAS.542..560B/abstract",
     "year": "2025",
     "title": "Exploring the interaction between the MW and LMC with a large sample of blue horizontal branch stars from the DESI survey",
@@ -1260,6 +1410,9 @@
    },
    {
     "bibcode": "2025ApJ...985..221B",
+    "surname": "Beane",
+    "pubdate": "2025-06-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2025ApJ...985..221B/abstract",
     "year": "2025",
     "title": "Rising from the Ashes. II. The Bar-driven Abundance Bimodality of the Milky Way",
@@ -1285,6 +1438,9 @@
    },
    {
     "bibcode": "2025MNRAS.537.3234T",
+    "surname": "Tovmassian",
+    "pubdate": "2025-03-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2025MNRAS.537.3234T/abstract",
     "year": "2025",
     "title": "V498 Hya, a new candidate for a period bouncer cataclysmic variable",
@@ -1310,6 +1466,9 @@
    },
    {
     "bibcode": "2025ApJ...979..136F",
+    "surname": "Frankel",
+    "pubdate": "2025-02-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2025ApJ...979..136F/abstract",
     "year": "2025",
     "title": "What Does the LMC Look Like? It Depends on [M/H] and Age",
@@ -1335,6 +1494,9 @@
    },
    {
     "bibcode": "2025ApJ...978..152W",
+    "surname": "Woody",
+    "pubdate": "2025-01-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2025ApJ...978..152W/abstract",
     "year": "2025",
     "title": "The Rapid Formation of the Metal-poor Milky Way",
@@ -1360,6 +1522,9 @@
    },
    {
     "bibcode": "2024arXiv241001874N",
+    "surname": "Naidu",
+    "pubdate": "2024-10-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2024arXiv241001874N/abstract",
     "year": "2024",
     "title": "All the Little Things in Abell 2744: &gt;1000 Gravitationally Lensed Dwarf Galaxies at z=0-9 from JWST NIRCam Grism Spectroscopy",
@@ -1385,6 +1550,9 @@
    },
    {
     "bibcode": "2024ApJ...972...73S",
+    "surname": "Semenov",
+    "pubdate": "2024-09-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2024ApJ...972...73S/abstract",
     "year": "2024",
     "title": "Formation of Galactic Disks. II. The Physical Drivers of Disk Spin-up",
@@ -1410,6 +1578,9 @@
    },
    {
     "bibcode": "2024arXiv240612969H",
+    "surname": "Han",
+    "pubdate": "2024-06-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2024arXiv240612969H/abstract",
     "year": "2024",
     "title": "Our Halo of Ice and Fire: Strong Kinematic Asymmetries in the Galactic Halo",
@@ -1435,6 +1606,9 @@
    },
    {
     "bibcode": "2024MNRAS.530.2512L",
+    "surname": "Limberg",
+    "pubdate": "2024-05-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2024MNRAS.530.2512L/abstract",
     "year": "2024",
     "title": "Extending the chemical reach of the H3 survey: detailed abundances of the dwarf-galaxy stellar stream Wukong/LMS-1<sup></sup>",
@@ -1460,6 +1634,9 @@
    },
    {
     "bibcode": "2024ApJS..272....2L",
+    "surname": "Li",
+    "pubdate": "2024-05-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2024ApJS..272....2L/abstract",
     "year": "2024",
     "title": "AspGap: Augmented Stellar Parameters and Abundances for 37 Million Red Giant Branch Stars from Gaia XP Low-resolution Spectra",
@@ -1485,6 +1662,9 @@
    },
    {
     "bibcode": "2024AJ....167..173S",
+    "surname": "Sizemore",
+    "pubdate": "2024-04-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2024AJ....167..173S/abstract",
     "year": "2024",
     "title": "A Self-consistent Data-driven Model for Determining Stellar Parameters from Optical and Near-infrared Spectra",
@@ -1510,6 +1690,9 @@
    },
    {
     "bibcode": "2024ApJ...962...84S",
+    "surname": "Semenov",
+    "pubdate": "2024-02-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2024ApJ...962...84S/abstract",
     "year": "2024",
     "title": "Formation of Galactic Disks. I. Why Did the Milky Way's Disk Form Unusually Early?",
@@ -1535,6 +1718,9 @@
    },
    {
     "bibcode": "2024ApJ...961L..41J",
+    "surname": "Ji",
+    "pubdate": "2024-02-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2024ApJ...961L..41J/abstract",
     "year": "2024",
     "title": "Spectacular Nucleosynthesis from Early Massive Stars",
@@ -1560,6 +1746,9 @@
    },
    {
     "bibcode": "2023MNRAS.525.3597I",
+    "surname": "Inight",
+    "pubdate": "2023-11-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2023MNRAS.525.3597I/abstract",
     "year": "2023",
     "title": "Cataclysmic Variables from Sloan Digital Sky Survey - V. The search for period bouncers continues",
@@ -1585,6 +1774,9 @@
    },
    {
     "bibcode": "2023ApJS..267...44A",
+    "surname": "Almeida",
+    "pubdate": "2023-08-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2023ApJS..267...44A/abstract",
     "year": "2023",
     "title": "The Eighteenth Data Release of the Sloan Digital Sky Surveys: Targeting and First Spectra from SDSS-V",
@@ -1610,6 +1802,9 @@
    },
    {
     "bibcode": "2023OJAp....6E..28E",
+    "surname": "El-Badry",
+    "pubdate": "2023-07-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2023OJAp....6E..28E/abstract",
     "year": "2023",
     "title": "The fastest stars in the Galaxy",
@@ -1635,6 +1830,9 @@
    },
    {
     "bibcode": "2023ApJS..267....8A",
+    "surname": "Andrae",
+    "pubdate": "2023-07-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2023ApJS..267....8A/abstract",
     "year": "2023",
     "title": "Robust Data-driven Metallicities for 175 Million Stars from Gaia XP Spectra",
@@ -1660,6 +1858,9 @@
    },
    {
     "bibcode": "2022AJ....164..249H",
+    "surname": "Han",
+    "pubdate": "2022-12-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2022AJ....164..249H/abstract",
     "year": "2022",
     "title": "The Stellar Halo of the Galaxy is Tilted and Doubly Broken",
@@ -1685,6 +1886,9 @@
    },
    {
     "bibcode": "2022ApJ...934...14H",
+    "surname": "Han",
+    "pubdate": "2022-07-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2022ApJ...934...14H/abstract",
     "year": "2022",
     "title": "A Tilt in the Dark Matter Halo of the Galaxy",
@@ -1710,6 +1914,9 @@
    },
    {
     "bibcode": "2022MNRAS.513..754H",
+    "surname": "Hwang",
+    "pubdate": "2022-06-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2022MNRAS.513..754H/abstract",
     "year": "2022",
     "title": "Wide binaries from the H3 survey: the thick disc and halo have similar wide binary fractions",
@@ -1735,6 +1942,9 @@
    },
    {
     "bibcode": "2022arXiv220409057N",
+    "surname": "Naidu",
+    "pubdate": "2022-04-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2022arXiv220409057N/abstract",
     "year": "2022",
     "title": "Live Fast, Die α-Enhanced: The Mass-Metallicity-α Relation of the Milky Way's Disrupted Dwarf Galaxies",
@@ -1760,6 +1970,9 @@
    },
    {
     "bibcode": "2022arXiv220402989C",
+    "surname": "Conroy",
+    "pubdate": "2022-04-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2022arXiv220402989C/abstract",
     "year": "2022",
     "title": "Birth of the Galactic Disk Revealed by the H3 Survey",
@@ -1785,6 +1998,9 @@
    },
    {
     "bibcode": "2022ApJ...926L..36N",
+    "surname": "Naidu",
+    "pubdate": "2022-02-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2022ApJ...926L..36N/abstract",
     "year": "2022",
     "title": "Evidence from Disrupted Halo Dwarfs that r-process Enrichment via Neutron Star Mergers is Delayed by ≳500 Myr",
@@ -1810,6 +2026,9 @@
    },
    {
     "bibcode": "2021MNRAS.503.3975P",
+    "surname": "Petrosky",
+    "pubdate": "2021-05-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2021MNRAS.503.3975P/abstract",
     "year": "2021",
     "title": "Variability, periodicity, and contact binaries in WISE",
@@ -1837,6 +2056,9 @@
   "otherpubs": [
    {
     "bibcode": "2026SPIE14152E..2UW",
+    "surname": "Werneken",
+    "pubdate": "2026-08-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2026SPIE14152E..2UW/abstract",
     "year": "2026",
     "title": "Defining system requirements and science drivers for Boombox, twin high-throughput spectrographs on 6.5m MMT and Magellan Telescopes",
@@ -1862,6 +2084,9 @@
    },
    {
     "bibcode": "2026SPIE14149E..9QP",
+    "surname": "Piotrowski",
+    "pubdate": "2026-08-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2026SPIE14149E..9QP/abstract",
     "year": "2026",
     "title": "Optical design of Boombox: a high-throughput optical spectrograph on dual-hemisphere 6.5-meter telescopes",
@@ -1887,6 +2112,9 @@
    },
    {
     "bibcode": "2026SPIE14149E..9PP",
+    "surname": "Piotrowski",
+    "pubdate": "2026-08-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2026SPIE14149E..9PP/abstract",
     "year": "2026",
     "title": "Optical design of the Via Instrument: a wide-field radial velocity survey spectrograph on dual-hemisphere 6.5-meter telescopes",
@@ -1912,6 +2140,9 @@
    },
    {
     "bibcode": "2026SPIE14149E..29F",
+    "surname": "Frostig",
+    "pubdate": "2026-08-00",
+    "first_advisee": false,
     "url": "https://scixplorer.org/abs/2026SPIE14149E..29F/abstract",
     "year": "2026",
     "title": "Boombox on the MMT and Magellan Telescopes: expanding spectroscopic capacity for the time-domain era",
@@ -1937,6 +2168,9 @@
    },
    {
     "bibcode": null,
+    "surname": "Dey",
+    "pubdate": "2023-00-00",
+    "first_advisee": false,
     "url": null,
     "year": "2023",
     "title": "RomAndromeda: The Roman Survey of the Andromeda Halo",
@@ -1962,6 +2196,9 @@
    },
    {
     "bibcode": null,
+    "surname": "Han",
+    "pubdate": "2022-00-00",
+    "first_advisee": false,
     "url": null,
     "year": "2022",
     "title": "NANCY: Next-generation All-sky Near-infrared Community surveY",
@@ -1987,6 +2224,9 @@
    },
    {
     "bibcode": null,
+    "surname": "Conroy",
+    "pubdate": "2022-00-00",
+    "first_advisee": false,
     "url": null,
     "year": "2022",
     "title": "A Fast All-Sky Spectroscopic Survey to Discover the Nature of Dark Matter, Find the Edge of Galaxy Formation, and Map the Cold Gas Feeding the Milky Way",
