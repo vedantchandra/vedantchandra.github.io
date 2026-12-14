@@ -56,3 +56,32 @@ journal_overrides:
 # Force a display year, e.g. when a paper is in press for next volume year.
 year_overrides: {}
 
+# Entries ADS does not have (white papers, ...). They are merged by year into
+# "Other Publications", in the CV and on the website, below any dated ADS
+# record of the same year; within a year they keep the order listed here.
+# Typed exactly as they should read: "Vedant Chandra" is bolded, the rest is
+# printed as is. Add `url:` to link the venue.
+manual_publications:
+  - authors: "Arjun Dey, Joan Najita, Carrie Fillion, et al"
+    year: 2023
+    title: "RomAndromeda: The Roman Survey of the Andromeda Halo"
+    venue: "NASA Roman Core Community Survey White Paper"
+  - authors: "Jiwon Jesse Han, Arjun Dey, Adrian M. Price-Whelan, et al"
+    year: 2022
+    title: "NANCY: Next-generation All-sky Near-infrared Community surveY"
+    venue: "NASA Roman Core Community Survey White Paper"
+  - authors: "Charlie Conroy, Dan Fabricant, Nelson Caldwell, Vedant Chandra, et al"
+    year: 2022
+    title: "A Fast All-Sky Spectroscopic Survey to Discover the Nature of Dark Matter, Find the Edge of Galaxy Formation, and Map the Cold Gas Feeding the Milky Way"
+    venue: "CfA Science & Technology White Paper"
+  # Previously commented out in the CV; uncomment to list them.
+  # - authors: "Sy Boles & Vedant Chandra"
+  #   year: 2025
+  #   title: "Strange galactic facts"
+  #   venue: "The Harvard Gazette"
+  #   url: "https://news.harvard.edu/gazette/story/2025/05/strange-galactic-facts/"
+  # - authors: "Vedant Chandra"
+  #   year: 2020
+  #   title: "Measuring the White Dwarf Mass-Radius Relation using Thousands of Stars"
+  #   venue: "astrobites"
+  #   url: "https://astrobites.org/2020/09/28/ur-29-measuring-the-white-dwarf-mass-radius-relation-using-thousands-of-stars/"

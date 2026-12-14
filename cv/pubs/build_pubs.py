@@ -1,8 +1,14 @@
 #!/usr/bin/env python3
-"""Generate the CV publication sections from ADS libraries.
+"""Generate the publication lists for the CV and the website from ADS.
 
-    python3 pubs/build_pubs.py            # fetch from ADS, write generated/*.tex
+    python3 pubs/build_pubs.py            # fetch from ADS, write everything
     python3 pubs/build_pubs.py --offline  # rebuild from pubs/cache/ads_raw.json
+
+Outputs, all from the same decisions (sections, venues, overrides, advisees):
+
+    generated/pubs-*.tex                  the CV's sections, \\input by chandra_cv.tex
+    ../site/src/data/publications.json    the website's Publications page
+                                          (only if the Astro site/ exists)
 
 Sections are split by set arithmetic over three nested ADS libraries:
 
@@ -10,10 +16,10 @@ Sections are split by set arithmetic over three nested ADS libraries:
     colead  = L_leadcolead - L_lead
     other   = L_all        - L_leadcolead
 
-Conference proceedings (doctype "inproceedings", e.g. SPIE papers) are pulled
-out of whichever group they fall in and written as bare \\items to
-generated/pubs-proceedings.tex, which the CV inputs inside its hand-written
-"Other Publications" list.
+"Other Publications" is conference proceedings (doctype "inproceedings", e.g.
+SPIE papers, pulled out of whichever group they fall in) plus the entries ADS
+does not have (white papers), listed under manual_publications in
+overrides.yaml. Both are written to generated/pubs-otherpubs.tex.
 
 This needs no author-position parsing: membership is whatever you curated in
 ADS. The nesting is asserted on every run, so a paper filed in the wrong
@@ -37,6 +43,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parent
 CACHE = HERE / "cache" / "ads_raw.json"
 OUT = ROOT / "generated"
+SITE_DATA = ROOT.parent / "site" / "src" / "data" / "publications.json"
 
 API = "https://api.scixplorer.org/v1"
 ABS = "https://scixplorer.org/abs/{}/abstract"
@@ -207,6 +214,37 @@ def clean(s, warn=None):
     return s
 
 
+# Inverse of UNICODE_MATH, for TeX that ADS itself puts in titles ($\\alpha$).
+TEX_TO_UNICODE = {v: k for k, v in UNICODE_MATH.items()}
+
+
+def _math_to_html(m):
+    s = m.group(1)
+    for k, v in sorted(TEX_TO_UNICODE.items(), key=lambda kv: -len(kv[0])):
+        s = s.replace(k, v)
+    s = re.sub(r"\^\{(.*?)\}|\^(\S)", lambda g: f"<sup>{g.group(1) or g.group(2)}</sup>", s)
+    s = re.sub(r"_\{(.*?)\}|_(\S)", lambda g: f"<sub>{g.group(1) or g.group(2)}</sub>", s)
+    return s.replace("{", "").replace("}", "")
+
+
+def html_text(s, warn=None):
+    """clean() for the website: HTML-escaped text, Unicode kept, ADS's SGML
+    sub/sup tags and inline $...$ maths turned into <sub>/<sup>."""
+    s = html.escape(html.unescape(s), quote=False)
+    s = re.sub(r"&lt;SUB&gt;(.*?)&lt;/SUB&gt;", r"<sub>\1</sub>", s, flags=re.I)
+    s = re.sub(r"&lt;SUP&gt;(.*?)&lt;/SUP&gt;", r"<sup>\1</sup>", s, flags=re.I)
+    s = re.sub(r"&lt;/?[A-Za-z]+&gt;", "", s)
+    # TeX dash ligatures in ADS titles ("ATLAS--Aliqa Uma") print literally
+    # in HTML, so spell them out; LaTeX does this itself for the CV.
+    for k, v in {"─": "–", "‐": "-", "---": "—", "--": "–"}.items():
+        s = s.replace(k, v)
+    s = re.sub(r"\$(.+?)\$", _math_to_html, s)
+    s = re.sub(r"\s+", " ", s).strip()
+    if warn is not None and "\\" in s:
+        warn.append(f"unconverted TeX in web title: {s[:60]}")
+    return s
+
+
 def flip(name):
     """ADS 'Chandra, Vedant' -> CV 'Vedant Chandra'."""
     if "," in name:
@@ -219,30 +257,38 @@ def flip(name):
 # rendering
 # --------------------------------------------------------------------------
 
-def render_authors(authors, cfg):
+def author_list(authors, cfg):
+    """The authors to show, as (display name, is_me, is_advisee), and whether
+    the list is cut short. Both renderings below share this rule."""
     me = cfg["self_ads_name"]
     advisees = {a for a in cfg.get("advisees", [])}
     fixes = cfg.get("name_fixes", {})
-
-    def one(a):
+    etal = len(authors) > cfg["max_authors"]
+    shown = authors[:cfg["etal_authors"]] if etal else authors
+    out = []
+    for a in shown:
         # Normalise first: ADS spells some people more than one way, so self
         # and advisee matching must happen on the canonical form.
         canon = fixes.get(a, a)
-        disp = clean(flip(canon))
-        if canon == me:
+        out.append((flip(canon), canon == me, canon in advisees))
+    return out, etal
+
+
+def render_authors(authors, cfg):
+    shown, etal = author_list(authors, cfg)
+
+    def one(name, is_me, is_advisee):
+        disp = clean(name)
+        if is_me:
             return r"\textbf{" + disp + "}"
-        if canon in advisees:
+        if is_advisee:
             return disp + r"$^\ast$"
         return disp
 
-    n = len(authors)
-    if n == 1:
-        return one(authors[0])
-    if n == 2:
-        return f"{one(authors[0])} \\& {one(authors[1])}"
-    if n <= cfg["max_authors"]:
-        return ", ".join(one(a) for a in authors)
-    return ", ".join(one(a) for a in authors[:cfg["etal_authors"]]) + ", et al."
+    names = [one(*a) for a in shown]
+    if len(names) == 2 and not etal:
+        return f"{names[0]} \\& {names[1]}"
+    return ", ".join(names) + (", et al." if etal else "")
 
 
 # Free-text arXiv comments, e.g. "submitted to ApJ", "Submitted to the Open
@@ -283,16 +329,17 @@ def canonical_journal(name):
     return CANON.get(key) or CANON.get(re.sub(r"^the ", "", key)) or name.strip()
 
 
-def render_journal(doc, cfg, warn):
+def render_journal(doc, cfg, warn, esc=clean):
     """Journal string. Published papers come straight from ADS; preprints need
-    a hint, because ADS does not know where an eprint was submitted."""
+    a hint, because ADS does not know where an eprint was submitted. `esc` is
+    clean (LaTeX) or html_text (website)."""
     bib = doc["bibcode"]
     ov = cfg.get("journal_overrides", {})
 
     # SPIE e-locators (141499P) are final article IDs, not advance-access
     # placeholders, so they bypass the page check below.
     if bib[4:8] == "SPIE":
-        pub = clean(doc["pub"])
+        pub = esc(doc["pub"])
         page = (doc.get("page") or [None])[0]
         return ", ".join(x for x in (f"Proc. SPIE {doc.get('volume', '')}".strip(),
                                      pub, page) if x)
@@ -300,7 +347,7 @@ def render_journal(doc, cfg, warn):
     if doc.get("pub") != "arXiv e-prints":
         if bib in ov:
             warn.append(f"stale journal_override (now published): {bib}")
-        pub = clean(doc["pub"])
+        pub = esc(doc["pub"])
         vol = doc.get("volume")
         page = (doc.get("page") or [None])[0]
         # Advance-access papers carry a submission id ("stag1254") rather than
@@ -316,7 +363,7 @@ def render_journal(doc, cfg, warn):
         return f"{pub}, in press"
 
     if bib in ov:
-        return clean(str(ov[bib]))
+        return esc(str(ov[bib]))
 
     # Fall back to parsing the free-text arXiv comment field.
     note = " ".join(doc.get("pubnote") or [])
@@ -328,7 +375,7 @@ def render_journal(doc, cfg, warn):
             else "in press"
         warn.append(f"journal read from arXiv comment for {bib}: "
                     f"{name!r} ({status}) -- pin it in overrides.yaml if wrong")
-        return f"{clean(name)}, {status}"
+        return f"{esc(name)}, {status}"
 
     # Last resort. Not "submitted": nothing here says it was submitted
     # anywhere, and for a white paper that is simply untrue. State only what
@@ -349,6 +396,50 @@ def render_item(doc, cfg, warn):
             f"\\textit{{\\href{{{url}}}{{{journal}}}}}\n")
 
 
+def render_manual(m):
+    """An overrides.yaml manual_publications entry, typed as it reads."""
+    authors = clean(m["authors"]).replace("Vedant Chandra",
+                                          r"\textbf{Vedant Chandra}")
+    venue = clean(m["venue"])
+    if m.get("url"):
+        venue = f"\\href{{{m['url']}}}{{{venue}}}"
+    return (f"    \\item {authors} ({m['year']}) \\\\\n"
+            f"    ``{{{clean(m['title'])}}}'' \\\\ \\textit{{{venue}}}\n")
+
+
+def web_record(doc, cfg, warn):
+    shown, etal = author_list(doc["author"], cfg)
+    return {
+        "bibcode": doc["bibcode"],
+        "url": ABS.format(doc["bibcode"]),
+        "year": str(cfg.get("year_overrides", {}).get(doc["bibcode"],
+                                                     doc["year"])),
+        "title": html_text(doc["title"][0], warn),
+        "venue": render_journal(doc, cfg, [], esc=html_text),
+        "authors": [{"name": html.escape(n, quote=False), "me": me,
+                     "advisee": adv} for n, me, adv in shown],
+        "etal": ", et al." if etal else None,
+    }
+
+
+def web_manual(m):
+    parts = [p.strip() for p in re.split(r",\s*|\s+&\s+", m["authors"])]
+    etal = None
+    if parts and parts[-1].lower().startswith("et al"):
+        etal = ", " + parts.pop()
+    return {
+        "bibcode": None,
+        "url": m.get("url"),
+        "year": str(m["year"]),
+        "title": html.escape(m["title"], quote=False),
+        "venue": html.escape(m["venue"], quote=False),
+        "authors": [{"name": html.escape(n, quote=False),
+                     "me": n == "Vedant Chandra", "advisee": False}
+                    for n in parts],
+        "etal": etal,
+    }
+
+
 PREAMBLE = (r"\begin{etaremune}\fontsize{1em}{1em}\fontspec[Path = fonts/,"
             r"LetterSpace= 0,BoldFont=CrimsonText-Bold,"
             r"ItalicFont=CrimsonText-Italic]{CrimsonText-Roman}")
@@ -363,10 +454,9 @@ def render_section(docs, cfg, warn):
     return f"{HEADER}{PREAMBLE}\n\n{body}\n\\end{{etaremune}}\n"
 
 
-def render_items(docs, cfg, warn):
+def render_items(items):
     """Bare \\items, for \\input inside a list the .tex already opened."""
-    body = "\n".join(render_item(d, cfg, warn) for d in docs)
-    return f"{HEADER}\n{body}"
+    return f"{HEADER}\n" + "\n".join(items)
 
 
 # --------------------------------------------------------------------------
@@ -406,8 +496,9 @@ def main():
         "lead":        libs["lead"] - procs,
         "colead":      libs["leadcolead"] - libs["lead"] - procs,
         "other":       libs["all"] - libs["leadcolead"] - procs,
-        "proceedings": procs,
+        "otherpubs":   procs,
     }
+    manual = cfg.get("manual_publications") or []
     warn = []
 
     for stale in sorted(excluded - libs["all"]):
@@ -419,7 +510,7 @@ def main():
             warn.append(f"stale {key[:-1]} (not in any library -- published "
                         f"under a new bibcode?): {stale}")
 
-    counts, kept = {}, []
+    counts, kept, web = {}, [], {}
     OUT.mkdir(exist_ok=True)
     for name, bibs in groups.items():
         docs = [by_bib[b] for b in bibs if b not in excluded]
@@ -429,9 +520,25 @@ def main():
         counts[name] = len(docs)
         kept += docs
         path = OUT / f"pubs-{name}.tex"
-        render = render_items if name == "proceedings" else render_section
-        path.write_text(render(docs, cfg, warn))
-        print(f"  wrote {path.relative_to(ROOT)}  ({len(docs)} items)")
+        if name == "otherpubs":
+            # Merge the manual entries in by year; within a year they keep
+            # their order in overrides.yaml and sit below dated ADS records.
+            entries = [((d.get("pubdate") or "", 1, d["bibcode"]), "ads", d)
+                       for d in docs]
+            entries += [((f"{m['year']}-00-00", 0, f"{len(manual) - i:04d}"),
+                         "manual", m) for i, m in enumerate(manual)]
+            entries.sort(key=lambda e: e[0], reverse=True)
+            path.write_text(render_items(
+                [render_item(x, cfg, warn) if kind == "ads"
+                 else render_manual(x) for _, kind, x in entries]))
+            web[name] = [web_record(x, cfg, warn) if kind == "ads"
+                         else web_manual(x) for _, kind, x in entries]
+            n = len(entries)
+        else:
+            path.write_text(render_section(docs, cfg, warn))
+            web[name] = [web_record(d, cfg, warn) for d in docs]
+            n = len(docs)
+        print(f"  wrote {path.relative_to(ROOT)}  ({n} items)")
 
     refereed = sum(1 for d in kept if d.get("doctype") == "article")
     total = len(kept) if not cfg.get("refereed_only") else refereed
@@ -444,8 +551,23 @@ def main():
         f"\\renewcommand{{\\hindex}}{{{raw['hindex']}}}\n")
     (OUT / "pubs-counts.tex").write_text(counts_tex)
 
+    # The website reads the same lists. Only written where the Astro site
+    # exists, so this stays a no-op on branches without it.
+    if SITE_DATA.parent.parent.is_dir():
+        SITE_DATA.parent.mkdir(exist_ok=True)
+        SITE_DATA.write_text(json.dumps({
+            "_note": "GENERATED by cv/pubs/build_pubs.py -- do not edit.",
+            "counts": {"total": total, "lead": counts["lead"],
+                       "colead": counts["colead"], "hindex": raw["hindex"]},
+            "library": "https://scixplorer.org/public-libraries/"
+                       + cfg["libraries"]["all"],
+            "sections": web,
+        }, indent=1, ensure_ascii=False) + "\n")
+        print(f"  wrote {SITE_DATA.relative_to(ROOT.parent)}")
+
     print(f"\n  lead={counts['lead']}  colead={counts['colead']}  "
-          f"other={counts['other']}  proceedings={counts['proceedings']}")
+          f"other={counts['other']}  proceedings={counts['otherpubs']}  "
+          f"manual={len(manual)}")
     print(f"  \\ntot={total} (all={len(kept)}, refereed-only={refereed})  "
           f"h-index={raw['hindex']}")
     if excluded & libs["all"]:

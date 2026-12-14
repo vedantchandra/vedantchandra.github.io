@@ -3,7 +3,7 @@
 PDF  := chandra_cv.pdf
 TEX  := chandra_cv.tex
 GEN  := generated/pubs-lead.tex generated/pubs-colead.tex \
-        generated/pubs-other.tex generated/pubs-proceedings.tex \
+        generated/pubs-other.tex generated/pubs-otherpubs.tex \
         generated/pubs-counts.tex
 LOG  := chandra_cv.log
 CFG  := $(wildcard config/*.tex config/*.sty)

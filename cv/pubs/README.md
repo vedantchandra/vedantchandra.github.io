@@ -1,7 +1,10 @@
 # Publication list pipeline
 
 `build_pubs.py` turns three ADS libraries (served by SciX, `api.scixplorer.org`)
-into the CV's publication sections. `chandra_cv.tex` `\input`s the result.
+into the CV's publication sections (`generated/*.tex`, which `chandra_cv.tex`
+`\input`s) and, from the same decisions, the website's Publications page data
+(`../site/src/data/publications.json`, written only where the Astro `site/`
+exists). One run, one set of overrides, both outputs.
 
 ```bash
 make            # refresh from ADS + rebuild the PDF
@@ -31,17 +34,18 @@ Three nested ADS libraries, differenced:
 | Lead-Author Publications | `lead` |
 | Publications as Co-Lead or Supervising Author | `leadcolead − lead` |
 | Co-Authored Publications | `all − leadcolead` |
-| top of Other Publications | any `doctype=inproceedings` (SPIE), whichever library it is in |
+| Other Publications | any `doctype=inproceedings` (SPIE), whichever library it is in, plus `manual_publications` |
 
 No author-position parsing: membership is whatever you curated in ADS. Move a
 paper between sections by moving it between libraries. The build asserts
 `lead ⊆ leadcolead ⊆ all` and stops if that breaks, so a paper filed in only
 the small library is an error rather than a silent omission.
 
-The rest of `Other Publications` is **not** generated — it is hand-written in
-`chandra_cv.tex`, because white papers, astrobites and press pieces are
-not consistently in ADS. Proceedings are `\input` as bare `\item`s at the top
-of that hand-written list (`generated/pubs-proceedings.tex`).
+Entries ADS does not have (white papers, press pieces) are listed under
+`manual_publications` in `overrides.yaml`, typed exactly as they should read.
+They are merged by year with the proceedings into
+`generated/pubs-otherpubs.tex` (bare `\item`s inside the CV's own list) and
+into the website's Other Publications.
 
 ## `overrides.yaml`
 
@@ -54,6 +58,7 @@ Everything ADS cannot know:
 | `advisees` | who gets the `$^\ast$` |
 | `name_fixes` | ADS spells some people two ways; normalise before matching |
 | `exclude` | in a library but not wanted as a generated CV entry |
+| `manual_publications` | Other Publications entries ADS does not have |
 | `journal_overrides` | where an eprint was submitted — ADS has no such field |
 | `year_overrides` | force a display year |
 | `refereed_only` | count only `doctype=article` in `\ntot` |
