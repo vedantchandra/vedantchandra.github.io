@@ -199,3 +199,40 @@ figcaption {
 .theme-switch:hover {
   color: var(--text);
 }
+
+/* Research figures: one per section, floated with text wrapping, sides
+   alternating. Sections contain their float so it never spills into the
+   next heading. Below 40rem they stack full width above the text. */
+section {
+  display: flow-root;
+}
+
+figure.float {
+  width: 45%;
+  margin: 0.35rem 0 1rem;
+}
+
+figure.float.right {
+  float: right;
+  margin-left: 1.5rem;
+}
+
+figure.float.left {
+  float: left;
+  margin-right: 1.5rem;
+}
+
+@media (max-width: 40rem) {
+  figure.float.left,
+  figure.float.right {
+    float: none;
+    width: 100%;
+    margin: 0 0 1rem;
+  }
+}
+
+/* White-background media keep their white in dark mode, framed as a panel. */
+:root:not([data-theme="light"]) figure.panel video,
+:root:not([data-theme="light"]) figure.panel img {
+  border-radius: 4px;
+}
