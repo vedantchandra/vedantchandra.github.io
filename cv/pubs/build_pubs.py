@@ -19,7 +19,7 @@ This needs no author-position parsing: membership is whatever you curated in
 ADS. The nesting is asserted on every run, so a paper filed in the wrong
 library is a build error rather than a silently missing entry.
 
-This script owns *content*. minimal-resume.tex and config/ own *appearance*.
+This script owns *content*. chandra_cv.tex and config/ own *appearance*.
 Never hand-edit anything in generated/ -- every run clobbers it. Corrections
 belong in pubs/overrides.yaml.
 """
@@ -30,6 +30,7 @@ import json
 import pathlib
 import re
 import sys
+import urllib.error
 import urllib.request
 
 HERE = pathlib.Path(__file__).resolve().parent
@@ -37,8 +38,8 @@ ROOT = HERE.parent
 CACHE = HERE / "cache" / "ads_raw.json"
 OUT = ROOT / "generated"
 
-API = "https://api.adsabs.harvard.edu/v1"
-ABS = "https://ui.adsabs.harvard.edu/abs/{}/abstract"
+API = "https://api.scixplorer.org/v1"
+ABS = "https://scixplorer.org/abs/{}/abstract"
 
 # A real page: 146, L24, e12. Not: stag1254 (MNRAS advance access).
 PAGE_RE = re.compile(r"^[Le]?\d+$")
@@ -69,7 +70,7 @@ def token():
     if p.exists():
         return p.read_text().strip()
     sys.exit("No ADS token. Put one in ~/.ads/dev_key or set $ADS_DEV_KEY.\n"
-             "Get one at https://ui.adsabs.harvard.edu/user/settings/token")
+             "Get one at https://scixplorer.org/user/settings/token")
 
 
 # --------------------------------------------------------------------------
@@ -78,8 +79,19 @@ def token():
 
 def _req(url, data=None, ctype="application/json"):
     hdr = {"Authorization": f"Bearer {token()}", "Content-Type": ctype}
-    return json.load(urllib.request.urlopen(
-        urllib.request.Request(url, data=data, headers=hdr)))
+    try:
+        return json.load(urllib.request.urlopen(
+            urllib.request.Request(url, data=data, headers=hdr)))
+    except urllib.error.HTTPError as e:
+        hint = {401: "token rejected -- make a new one at "
+                     "https://scixplorer.org/user/settings/token",
+                404: "not found -- check the library IDs in overrides.yaml",
+                429: "rate limited -- wait and retry, or use `make offline`"}
+        sys.exit(f"SciX API error {e.code} for {url.split('?')[0]}\n"
+                 f"  {hint.get(e.code, e.reason)}")
+    except urllib.error.URLError as e:
+        sys.exit(f"Cannot reach the SciX API ({e.reason}). "
+                 f"`make offline` rebuilds from the cache.")
 
 
 def fetch_library(libid):
@@ -247,7 +259,7 @@ JOURNAL_HINT = re.compile(
 # converge on one spelling.
 _JOURNALS = [
     ("The Astrophysical Journal", ["apj"]),
-    ("The Astrophysical Journal Letters", ["apjl"]),
+    ("The Astrophysical Journal Letters", ["apjl", "apj letters"]),
     ("The Astrophysical Journal Supplement Series", ["apjs"]),
     ("The Astronomical Journal", ["aj"]),
     ("Monthly Notices of the Royal Astronomical Society", ["mnras"]),
@@ -400,6 +412,12 @@ def main():
 
     for stale in sorted(excluded - libs["all"]):
         warn.append(f"stale exclude (not in any library): {stale}")
+    # ADS replaces an eprint's bibcode with the journal one on publication, so
+    # an override keyed on the arXiv bibcode silently stops matching anything.
+    for key in ("journal_overrides", "year_overrides"):
+        for stale in sorted(set(cfg.get(key) or {}) - libs["all"]):
+            warn.append(f"stale {key[:-1]} (not in any library -- published "
+                        f"under a new bibcode?): {stale}")
 
     counts, kept = {}, []
     OUT.mkdir(exist_ok=True)

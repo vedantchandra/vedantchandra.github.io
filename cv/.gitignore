@@ -9,5 +9,5 @@
 *.fls
 *.fdb_latexmk
 .DS_Store
-minimal-resume.pdf
+chandra_cv.pdf
 __pycache__/

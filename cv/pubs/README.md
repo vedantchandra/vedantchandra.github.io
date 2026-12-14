@@ -1,7 +1,7 @@
 # Publication list pipeline
 
-`build_pubs.py` turns three ADS libraries into the three refereed publication
-sections of the CV. `minimal-resume.tex` `\input`s the result.
+`build_pubs.py` turns three ADS libraries (served by SciX, `api.scixplorer.org`)
+into the CV's publication sections. `chandra_cv.tex` `\input`s the result.
 
 ```bash
 make            # refresh from ADS + rebuild the PDF
@@ -13,7 +13,7 @@ make check      # fonts embedded, no LaTeX errors
 
 - **`build_pubs.py` owns content.** Author lists, journal strings, ordering,
   counters.
-- **`minimal-resume.tex` and `config/` own appearance.** Fonts, spacing,
+- **`chandra_cv.tex` and `config/` own appearance.** Fonts, spacing,
   section headings.
 
 If you find yourself parsing text in the `.tex`, or setting font sizes in
@@ -31,15 +31,17 @@ Three nested ADS libraries, differenced:
 | Lead-Author Publications | `lead` |
 | Publications as Co-Lead or Supervising Author | `leadcolead − lead` |
 | Co-Authored Publications | `all − leadcolead` |
+| top of Other Publications | any `doctype=inproceedings` (SPIE), whichever library it is in |
 
 No author-position parsing: membership is whatever you curated in ADS. Move a
 paper between sections by moving it between libraries. The build asserts
 `lead ⊆ leadcolead ⊆ all` and stops if that breaks, so a paper filed in only
 the small library is an error rather than a silent omission.
 
-`Unrefereed Publications` is **not** generated — it is hand-written in
-`minimal-resume.tex`, because white papers, astrobites and press pieces are
-not consistently in ADS.
+The rest of `Other Publications` is **not** generated — it is hand-written in
+`chandra_cv.tex`, because white papers, astrobites and press pieces are
+not consistently in ADS. Proceedings are `\input` as bare `\item`s at the top
+of that hand-written list (`generated/pubs-proceedings.tex`).
 
 ## `overrides.yaml`
 
@@ -51,13 +53,17 @@ Everything ADS cannot know:
 | `self_ads_name` | who to bold |
 | `advisees` | who gets the `$^\ast$` |
 | `name_fixes` | ADS spells some people two ways; normalise before matching |
-| `exclude` | in a library but not a refereed CV entry (e.g. the Via overview) |
+| `exclude` | in a library but not wanted as a generated CV entry |
 | `journal_overrides` | where an eprint was submitted — ADS has no such field |
 | `year_overrides` | force a display year |
 | `refereed_only` | count only `doctype=article` in `\ntot` |
 
 The build warns about **stale** overrides — a `journal_overrides` entry whose
-paper is now published — so the file cleans itself up as papers progress.
+paper is now published, or whose arXiv bibcode has vanished because ADS
+merged it into the journal record — so you know which lines to delete.
+
+Editing this file is enough: `make pdf` / `make cv` notice the change and
+regenerate the sections from the cache before rebuilding.
 
 Papers with no ADS record are deliberately out of scope: the CV shows exactly
 what is in the libraries. To add a paper, add it to ADS.
@@ -76,7 +82,7 @@ that need a human:
 
 Read from `~/.ads/dev_key` (chmod 600) or `$ADS_DEV_KEY`. Deliberately never
 read from inside the repo, so it cannot be committed. Get one at
-<https://ui.adsabs.harvard.edu/user/settings/token>.
+<https://scixplorer.org/user/settings/token>.
 
 ## Known cosmetic difference
 

@@ -1,11 +1,11 @@
 .PHONY: all pubs offline pdf publish clean check
 
-PDF  := minimal-resume.pdf
-TEX  := minimal-resume.tex
+PDF  := chandra_cv.pdf
+TEX  := chandra_cv.tex
 GEN  := generated/pubs-lead.tex generated/pubs-colead.tex \
         generated/pubs-other.tex generated/pubs-proceedings.tex \
         generated/pubs-counts.tex
-LOG  := minimal-resume.log
+LOG  := chandra_cv.log
 CFG  := $(wildcard config/*.tex config/*.sty)
 
 # Where the Jekyll site serves the CV from. Relative, so the whole cv/
@@ -22,6 +22,18 @@ pubs:
 # Same, but from the cached ADS response -- works on a plane.
 offline:
 	python3 pubs/build_pubs.py --offline
+
+# Editing overrides.yaml or build_pubs.py must regenerate the sections, or the
+# PDF is rebuilt from stale generated/*.tex and the change silently never
+# shows. Offline, so this never needs the network. build_pubs.py writes
+# pubs-counts.tex last, so it stands in for the whole set (make 3.81 has no
+# grouped targets; listing all five would run the script five times).
+PUBSRC := pubs/overrides.yaml pubs/build_pubs.py pubs/cache/ads_raw.json
+
+generated/pubs-counts.tex: $(PUBSRC)
+	python3 pubs/build_pubs.py --offline
+
+$(filter-out generated/pubs-counts.tex,$(GEN)): generated/pubs-counts.tex ;
 
 # Two passes: etaremune needs the second to settle its numbering.
 pdf: $(PDF)
