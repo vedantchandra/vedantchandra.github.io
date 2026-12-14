@@ -186,3 +186,16 @@ figcaption {
 .pubs li {
   margin-bottom: 0.9rem;
 }
+
+.theme-switch {
+  font: inherit;
+  color: var(--muted);
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+.theme-switch:hover {
+  color: var(--text);
+}

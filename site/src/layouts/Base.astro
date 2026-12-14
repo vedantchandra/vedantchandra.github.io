@@ -29,6 +29,10 @@ const nav = [
     <title>{pageTitle}</title>
     {description && <meta name="description" content={description} />}
     <link rel="icon" href="data:," />
+    <script is:inline>
+      // Apply a saved choice before first paint, so light pages don't flash dark.
+      if (localStorage.getItem("theme") === "light") document.documentElement.dataset.theme = "light";
+    </script>
   </head>
   <body>
     <header class="site-header">
@@ -37,10 +41,29 @@ const nav = [
         {nav.map(({ href, label }) => (
           <a href={href} aria-current={href === path ? "page" : undefined}>{label}</a>
         ))}
+        <button class="theme-switch" type="button" aria-label="TODO: your text"></button>
       </nav>
     </header>
     <main>
       <slot />
     </main>
+    <script is:inline>
+      // Icon shows the theme you would switch to. \uFE0E keeps the glyphs as
+      // plain text rather than colour emoji.
+      const root = document.documentElement;
+      const button = document.querySelector(".theme-switch");
+      const show = () => (button.textContent = root.dataset.theme === "light" ? "\u263E\uFE0E" : "\u2600\uFE0E");
+      button.addEventListener("click", () => {
+        if (root.dataset.theme === "light") {
+          delete root.dataset.theme;
+          localStorage.removeItem("theme");
+        } else {
+          root.dataset.theme = "light";
+          localStorage.setItem("theme", "light");
+        }
+        show();
+      });
+      show();
+    </script>
   </body>
 </html>
