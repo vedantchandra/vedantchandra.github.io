@@ -30,14 +30,15 @@
   --measure: 42rem;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --text: #e4e4e4;
-    --muted: #a3a3a3;
-    --bg: #161616;
-    --link: #8db8f2;
-    --rule: #383838;
-  }
+/* Dark is the default, whatever the visitor's system setting; light applies
+   only when <html data-theme="light">. */
+:root:not([data-theme="light"]) {
+  --text: #e4e4e4;
+  --muted: #a3a3a3;
+  --bg: #161616;
+  --link: #8db8f2;
+  --rule: #383838;
+  color-scheme: dark;
 }
 
 *,
