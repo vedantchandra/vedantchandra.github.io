@@ -23,7 +23,7 @@ export DEFMSG
 help:
 	@grep -E '^#' $(MAKEFILE_LIST) | head -9 | sed 's/^# \{0,1\}//'
 
-# The usual loop: you edited cv/minimal-resume.tex, now put it on the site.
+# The usual loop: you edited cv/chandra_cv.tex, now put it on the site.
 # cv/Makefile's `publish` runs `check` first, so a CV with a dropped font or
 # a LaTeX error never reaches assets/.
 cv:

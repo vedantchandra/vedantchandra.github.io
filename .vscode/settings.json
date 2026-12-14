@@ -35,7 +35,7 @@
   "latex-workshop.latex.autoBuild.run": "onSave",
   "latex-workshop.latex.autoBuild.onSave.files.ignore": [],
 
-  // Never auto-clean: the Makefile's `check` target reads minimal-resume.log.
+  // Never auto-clean: the Makefile's `check` target reads chandra_cv.log.
   "latex-workshop.latex.autoClean.run": "never",
 
   // Outline (Ctrl+Shift+O / the LaTeX sidebar) for a 776-line one-file CV.

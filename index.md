@@ -23,7 +23,7 @@ In practical terms, I primarily seek answers to these questions by designing, co
 
 <h1 id="pub">Publications</h1>
 
-A compilation of all my publications is available on [NASA ADS](https://ui.adsabs.harvard.edu/public-libraries/frBgq47XRVm5Oy_ielR_6w) or [Google Scholar](https://scholar.google.com/citations?user=eFbbm5UAAAAJ&hl=en). 
+A compilation of all my publications is available on [SciX](https://scixplorer.org/public-libraries/frBgq47XRVm5Oy_ielR_6w) or [Google Scholar](https://scholar.google.com/citations?user=eFbbm5UAAAAJ&hl=en). 
 
 <h1 id="cv">Curriculum Vitae</h1>
 
