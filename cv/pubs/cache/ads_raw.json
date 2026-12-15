@@ -2,32 +2,33 @@
  "libraries": {
   "all": [
    "2026arXiv261202665A",
-   "2026arXiv261215636T",
    "2026arXiv261217249N",
    "2026arXiv261211680W",
-   "2026arXiv261200209C",
-   "2026ApJS..287....5M",
+   "2026arXiv261215636T",
+   "2026arXiv261218714C",
    "2026arXiv261137681A",
+   "2026ApJS..287....5M",
+   "2026arXiv261200209C",
    "2026ApJ..1009...94D",
    "2026arXiv261000456C",
    "2026SPIE14149E..9QP",
    "2026SPIE14149E..9PP",
-   "2026MNRAS.550g1254B",
    "2026SPIE14149E..29F",
-   "2026MNRAS.550g1157B",
    "2026SPIE14152E..2UW",
    "2026ApJ..1006..217A",
+   "2026MNRAS.550g1157B",
+   "2026MNRAS.550g1254B",
    "2026ApJS..285....9S",
    "2026MNRAS.549ag926B",
    "2026arXiv260726149S",
-   "2026NatAs..10..842J",
+   "2026arXiv260618332V",
    "2026OJAp....964326E",
    "2026ApJ..1003..188P",
-   "2026arXiv260618332V",
-   "2026ApJ..1002L..41A",
+   "2026NatAs..10..842J",
    "2026ApJ..1002..207A",
-   "2026AJ....171..235T",
+   "2026ApJ..1002L..41A",
    "2026ApJ..1000..283C",
+   "2026AJ....171..235T",
    "2026ApJ..1000L..44L",
    "2026ApJ..1000..151C",
    "2026ApJ...999..251A",
@@ -36,23 +37,23 @@
    "2025PASP..137j4103S",
    "2025PASP..137i4202N",
    "2025MNRAS.542..560B",
-   "2025ApJ...988..156C",
    "2025ApJ...989...24C",
+   "2025ApJ...988..156C",
    "2025ApJ...985..221B",
    "2025arXiv250411687A",
    "2025MNRAS.537.3234T",
-   "2025ApJ...979..136F",
    "2025OJAp....8E..16Z",
+   "2025ApJ...979..136F",
    "2025ApJ...978..152W",
    "2024ApJ...977..237C",
    "2024ApJ...975..293R",
    "2024arXiv241001874N",
    "2024ApJ...972..112C",
    "2024ApJ...972...73S",
-   "2024ApJ...968...42A",
    "2024arXiv240612969H",
-   "2024MNRAS.530.2512L",
+   "2024ApJ...968...42A",
    "2024ApJS..272....2L",
+   "2024MNRAS.530.2512L",
    "2024AJ....167..173S",
    "2024ApJ...963...17A",
    "2024ApJ...962...84S",
@@ -60,8 +61,8 @@
    "2023MNRAS.525.3597I",
    "2023ApJ...956..110C",
    "2023ApJS..267...44A",
-   "2023ApJS..267....8A",
    "2023ApJ...951...26C",
+   "2023ApJS..267....8A",
    "2023OJAp....6E..28E",
    "2022ApJ...940..127C",
    "2022ApJ...941...45R",
@@ -80,6 +81,7 @@
    "2020ApJ...899..146C"
   ],
   "lead": [
+   "2026arXiv261218714C",
    "2026arXiv261000456C",
    "2026ApJ..1000..283C",
    "2025ApJ...988..156C",
@@ -95,17 +97,18 @@
   ],
   "leadcolead": [
    "2026arXiv261217249N",
+   "2026arXiv261218714C",
    "2026arXiv261200209C",
    "2026arXiv261000456C",
-   "2026NatAs..10..842J",
    "2026arXiv260618332V",
-   "2026ApJ..1002L..41A",
+   "2026NatAs..10..842J",
    "2026ApJ..1002..207A",
+   "2026ApJ..1002L..41A",
    "2026ApJ..1000..283C",
    "2026ApJ..1000L..44L",
    "2026ApJ...999..251A",
-   "2025ApJ...988..156C",
    "2025ApJ...989...24C",
+   "2025ApJ...988..156C",
    "2025arXiv250411687A",
    "2025OJAp....8E..16Z",
    "2024ApJ...977..237C",
@@ -778,28 +781,6 @@
    "year": "2026"
   },
   {
-   "bibcode": "2023ApJS..267....8A",
-   "author": [
-    "Andrae, Ren\u00e9",
-    "Rix, Hans-Walter",
-    "Chandra, Vedant"
-   ],
-   "doctype": "article",
-   "page": [
-    "8"
-   ],
-   "pub": "The Astrophysical Journal Supplement Series",
-   "pubnote": [
-    "19 pages, 18 figures, accepted by ApJS; doi:10.3847/1538-4365/acd53e"
-   ],
-   "pubdate": "2023-07-00",
-   "title": [
-    "Robust Data-driven Metallicities for 175 Million Stars from Gaia XP Spectra"
-   ],
-   "volume": "267",
-   "year": "2023"
-  },
-  {
    "bibcode": "2026NatAs..10..842J",
    "author": [
     "Ji, Alexander P.",
@@ -848,6 +829,28 @@
    ],
    "volume": "10",
    "year": "2026"
+  },
+  {
+   "bibcode": "2023ApJS..267....8A",
+   "author": [
+    "Andrae, Ren\u00e9",
+    "Rix, Hans-Walter",
+    "Chandra, Vedant"
+   ],
+   "doctype": "article",
+   "page": [
+    "8"
+   ],
+   "pub": "The Astrophysical Journal Supplement Series",
+   "pubnote": [
+    "19 pages, 18 figures, accepted by ApJS; doi:10.3847/1538-4365/acd53e"
+   ],
+   "pubdate": "2023-07-00",
+   "title": [
+    "Robust Data-driven Metallicities for 175 Million Stars from Gaia XP Spectra"
+   ],
+   "volume": "267",
+   "year": "2023"
   },
   {
    "bibcode": "2026arXiv260726149S",
@@ -1246,6 +1249,37 @@
    "year": "2026"
   },
   {
+   "bibcode": "2022ApJ...941...45R",
+   "author": [
+    "Rix, Hans-Walter",
+    "Chandra, Vedant",
+    "Andrae, Ren\u00e9",
+    "Price-Whelan, Adrian M.",
+    "Weinberg, David H.",
+    "Conroy, Charlie",
+    "Fouesneau, Morgan",
+    "Hogg, David W.",
+    "De Angeli, Francesca",
+    "Naidu, Rohan P.",
+    "Xiang, Maosheng",
+    "Ruz-Mieres, Daniela"
+   ],
+   "doctype": "article",
+   "page": [
+    "45"
+   ],
+   "pub": "The Astrophysical Journal",
+   "pubnote": [
+    "21 pages, 9 figures, submitted to ApJ; doi:10.3847/1538-4357/ac9e01"
+   ],
+   "pubdate": "2022-12-00",
+   "title": [
+    "The Poor Old Heart of the Milky Way"
+   ],
+   "volume": "941",
+   "year": "2022"
+  },
+  {
    "bibcode": "2024ApJ...972..112C",
    "author": [
     "Chandra, Vedant",
@@ -1272,6 +1306,44 @@
    ],
    "volume": "972",
    "year": "2024"
+  },
+  {
+   "bibcode": "2026OJAp....964326E",
+   "author": [
+    "El-Badry, Kareem",
+    "Werner, Klaus",
+    "Shen, Ken J.",
+    "Strader, Jay",
+    "Rodriguez, Antonio C.",
+    "Han, Jiwon Jesse",
+    "Chandra, Vedant",
+    "Chomiuk, Laura",
+    "Vanderbosch, Zachary P.",
+    "Blomberg, Lisa",
+    "Yamaguchi, Natsuko",
+    "Nagarajan, Pranav",
+    "Caiazzo, Ilaria",
+    "van Roestel, Jan",
+    "Glanz, Hila",
+    "Wong, Tin Long Sunny",
+    "Bhat, Aakash",
+    "Hollands, Mark A.",
+    "G\u00e4nsicke, Boris T."
+   ],
+   "doctype": "article",
+   "page": [
+    "64326"
+   ],
+   "pub": "The Open Journal of Astrophysics",
+   "pubnote": [
+    "22 pages, 11 figures, accepted to OJAp. Data at https://doi.org/10.22002/aff3x-28035; http://arxiv.org/abs/2606.11293; doi:10.33232/001c.164326"
+   ],
+   "pubdate": "2026-06-00",
+   "title": [
+    "A systematic survey for hypervelocity runaways from thermonuclear supernovae"
+   ],
+   "volume": "9",
+   "year": "2026"
   },
   {
    "bibcode": "2025PASP..137j4103S",
@@ -1318,86 +1390,6 @@
    ],
    "volume": "137",
    "year": "2025"
-  },
-  {
-   "bibcode": "2026OJAp....964326E",
-   "author": [
-    "El-Badry, Kareem",
-    "Werner, Klaus",
-    "Shen, Ken J.",
-    "Strader, Jay",
-    "Rodriguez, Antonio C.",
-    "Han, Jiwon Jesse",
-    "Chandra, Vedant",
-    "Chomiuk, Laura",
-    "Vanderbosch, Zachary P.",
-    "Blomberg, Lisa",
-    "Yamaguchi, Natsuko",
-    "Nagarajan, Pranav",
-    "Caiazzo, Ilaria",
-    "van Roestel, Jan",
-    "Glanz, Hila",
-    "Wong, Tin Long Sunny",
-    "Bhat, Aakash",
-    "Hollands, Mark A.",
-    "G\u00e4nsicke, Boris T."
-   ],
-   "doctype": "article",
-   "page": [
-    "64326"
-   ],
-   "pub": "The Open Journal of Astrophysics",
-   "pubnote": [
-    "22 pages, 11 figures, accepted to OJAp. Data at https://doi.org/10.22002/aff3x-28035; http://arxiv.org/abs/2606.11293; doi:10.33232/001c.164326"
-   ],
-   "pubdate": "2026-06-00",
-   "title": [
-    "A systematic survey for hypervelocity runaways from thermonuclear supernovae"
-   ],
-   "volume": "9",
-   "year": "2026"
-  },
-  {
-   "bibcode": "2026ApJ..1009...94D",
-   "author": [
-    "Ding, Keyi",
-    "Gennaro, Mario",
-    "Avila, Roberto J.",
-    "Ricotti, Massimo",
-    "Beaton, Rachael L.",
-    "Boyer, Martha L.",
-    "Brown, Thomas M.",
-    "Calamida, Annalisa",
-    "Cassisi, Santi",
-    "Chandra, Vedant",
-    "Cohen, Roger E.",
-    "Correnti, Matteo",
-    "Crnojevi\u0107, Denija",
-    "El-Badry, Kareem",
-    "Geha, Marla",
-    "Guhathakurta, Puragra",
-    "Kallivayalil, Nitya",
-    "Kirby, Evan N.",
-    "McQuinn, Kristen. B. W.",
-    "Savino, Alessandro",
-    "Shariat, Cheyanne",
-    "Simon, Joshua D.",
-    "Weisz, Daniel R."
-   ],
-   "doctype": "article",
-   "page": [
-    "94"
-   ],
-   "pub": "The Astrophysical Journal",
-   "pubnote": [
-    "28 pages, 17 figures, accepted for publication in ApJ; http://arxiv.org/abs/2605.15069; Keyi Ding et al 2026 ApJ 1009 94; doi:10.3847/1538-4357/ae9f3e"
-   ],
-   "pubdate": "2026-10-00",
-   "title": [
-    "Probing the Initial Mass Function in the Early Universe: Direct Measurements in the Bo\u00f6tes I Ultrafaint Dwarf Galaxy with JWST/NIRCam"
-   ],
-   "volume": "1009",
-   "year": "2026"
   },
   {
    "bibcode": "2025MNRAS.542..560B",
@@ -1464,35 +1456,46 @@
    "year": "2025"
   },
   {
-   "bibcode": "2022ApJ...941...45R",
+   "bibcode": "2026ApJ..1009...94D",
    "author": [
-    "Rix, Hans-Walter",
+    "Ding, Keyi",
+    "Gennaro, Mario",
+    "Avila, Roberto J.",
+    "Ricotti, Massimo",
+    "Beaton, Rachael L.",
+    "Boyer, Martha L.",
+    "Brown, Thomas M.",
+    "Calamida, Annalisa",
+    "Cassisi, Santi",
     "Chandra, Vedant",
-    "Andrae, Ren\u00e9",
-    "Price-Whelan, Adrian M.",
-    "Weinberg, David H.",
-    "Conroy, Charlie",
-    "Fouesneau, Morgan",
-    "Hogg, David W.",
-    "De Angeli, Francesca",
-    "Naidu, Rohan P.",
-    "Xiang, Maosheng",
-    "Ruz-Mieres, Daniela"
+    "Cohen, Roger E.",
+    "Correnti, Matteo",
+    "Crnojevi\u0107, Denija",
+    "El-Badry, Kareem",
+    "Geha, Marla",
+    "Guhathakurta, Puragra",
+    "Kallivayalil, Nitya",
+    "Kirby, Evan N.",
+    "McQuinn, Kristen. B. W.",
+    "Savino, Alessandro",
+    "Shariat, Cheyanne",
+    "Simon, Joshua D.",
+    "Weisz, Daniel R."
    ],
    "doctype": "article",
    "page": [
-    "45"
+    "94"
    ],
    "pub": "The Astrophysical Journal",
    "pubnote": [
-    "21 pages, 9 figures, submitted to ApJ; doi:10.3847/1538-4357/ac9e01"
+    "28 pages, 17 figures, accepted for publication in ApJ; http://arxiv.org/abs/2605.15069; Keyi Ding et al 2026 ApJ 1009 94; doi:10.3847/1538-4357/ae9f3e"
    ],
-   "pubdate": "2022-12-00",
+   "pubdate": "2026-10-00",
    "title": [
-    "The Poor Old Heart of the Milky Way"
+    "Probing the Initial Mass Function in the Early Universe: Direct Measurements in the Bo\u00f6tes I Ultrafaint Dwarf Galaxy with JWST/NIRCam"
    ],
-   "volume": "941",
-   "year": "2022"
+   "volume": "1009",
+   "year": "2026"
   },
   {
    "bibcode": "2024ApJ...961L..41J",
@@ -1556,43 +1559,6 @@
    "year": "2024"
   },
   {
-   "bibcode": "2024ApJ...975..293R",
-   "author": [
-    "Rix, Hans-Walter",
-    "Chandra, Vedant",
-    "Zasowski, Gail",
-    "Pillepich, Annalisa",
-    "Khoperskov, Sergey",
-    "Feltzing, Sofia",
-    "Wyse, Rosemary F. G.",
-    "Frankel, Neige",
-    "Horta, Danny",
-    "Kollmeier, Juna",
-    "Stassun, Keivan",
-    "Ness, Melissa K.",
-    "Bird, Jonathan C.",
-    "Nidever, David",
-    "Fern\u00e1ndez-Trincado, Jos\u00e9 G.",
-    "Amarante, Jo\u00e3o A. S.",
-    "Laporte, Chervin F. P.",
-    "Lian, Jianhui"
-   ],
-   "doctype": "article",
-   "page": [
-    "293"
-   ],
-   "pub": "The Astrophysical Journal",
-   "pubnote": [
-    "11 pages, 7 figures, submitted to ApJ"
-   ],
-   "pubdate": "2024-11-00",
-   "title": [
-    "The Extremely Metal-rich Knot of Stars at the Heart of the Galaxy"
-   ],
-   "volume": "975",
-   "year": "2024"
-  },
-  {
    "bibcode": "2026ApJ..1002..207A",
    "author": [
     "Adamane Pallathadka, Gautham",
@@ -1630,6 +1596,138 @@
    ],
    "volume": "1002",
    "year": "2026"
+  },
+  {
+   "bibcode": "2022arXiv220402989C",
+   "author": [
+    "Conroy, Charlie",
+    "Weinberg, David H.",
+    "Naidu, Rohan P.",
+    "Buck, Tobias",
+    "Johnson, James W.",
+    "Cargile, Phillip",
+    "Bonaca, Ana",
+    "Caldwell, Nelson",
+    "Chandra, Vedant",
+    "Han, Jiwon Jesse",
+    "Johnson, Benjamin D.",
+    "Speagle, Joshua S.",
+    "Ting, Yuan-Sen",
+    "Woody, Turner",
+    "Zaritsky, Dennis"
+   ],
+   "doctype": "eprint",
+   "page": [
+    "arXiv:2204.02989"
+   ],
+   "pub": "arXiv e-prints",
+   "pubnote": [
+    "14 pages, 11 figures, submitted to OJAp"
+   ],
+   "pubdate": "2022-04-00",
+   "title": [
+    "Birth of the Galactic Disk Revealed by the H3 Survey"
+   ],
+   "year": "2022"
+  },
+  {
+   "bibcode": "2023ApJ...956..110C",
+   "author": [
+    "Chandra, Vedant",
+    "Naidu, Rohan P.",
+    "Conroy, Charlie",
+    "Bonaca, Ana",
+    "Zaritsky, Dennis",
+    "Cargile, Phillip A.",
+    "Caldwell, Nelson",
+    "Johnson, Benjamin D.",
+    "Han, Jiwon Jesse",
+    "Ting, Yuan-Sen"
+   ],
+   "doctype": "article",
+   "page": [
+    "110"
+   ],
+   "pub": "The Astrophysical Journal",
+   "pubnote": [
+    "21 pages, 12 figures. Submitted to ApJ; doi:10.3847/1538-4357/acf7bf"
+   ],
+   "pubdate": "2023-10-00",
+   "title": [
+    "Discovery of the Magellanic Stellar Stream Out to 100 kpc"
+   ],
+   "volume": "956",
+   "year": "2023"
+  },
+  {
+   "bibcode": "2024ApJ...975..293R",
+   "author": [
+    "Rix, Hans-Walter",
+    "Chandra, Vedant",
+    "Zasowski, Gail",
+    "Pillepich, Annalisa",
+    "Khoperskov, Sergey",
+    "Feltzing, Sofia",
+    "Wyse, Rosemary F. G.",
+    "Frankel, Neige",
+    "Horta, Danny",
+    "Kollmeier, Juna",
+    "Stassun, Keivan",
+    "Ness, Melissa K.",
+    "Bird, Jonathan C.",
+    "Nidever, David",
+    "Fern\u00e1ndez-Trincado, Jos\u00e9 G.",
+    "Amarante, Jo\u00e3o A. S.",
+    "Laporte, Chervin F. P.",
+    "Lian, Jianhui"
+   ],
+   "doctype": "article",
+   "page": [
+    "293"
+   ],
+   "pub": "The Astrophysical Journal",
+   "pubnote": [
+    "11 pages, 7 figures, submitted to ApJ"
+   ],
+   "pubdate": "2024-11-00",
+   "title": [
+    "The Extremely Metal-rich Knot of Stars at the Heart of the Galaxy"
+   ],
+   "volume": "975",
+   "year": "2024"
+  },
+  {
+   "bibcode": "2025ApJ...988..156C",
+   "author": [
+    "Chandra, Vedant",
+    "Naidu, Rohan P.",
+    "Conroy, Charlie",
+    "Garavito-Camargo, Nicolas",
+    "Laporte, Chervin",
+    "Bonaca, Ana",
+    "Cargile, Phillip A.",
+    "Cunningham, Emily",
+    "Han, Jiwon Jesse",
+    "Johnson, Benjamin D.",
+    "Rix, Hans-Walter",
+    "Ting, Yuan-Sen",
+    "Woody, Rebecca",
+    "Zaritsky, Dennis"
+   ],
+   "doctype": "article",
+   "page": [
+    "156"
+   ],
+   "pub": "The Astrophysical Journal",
+   "pubnote": [
+    "32 pages, 22 figures. Accepted to ApJ; doi:10.3847/1538-4357/addab6"
+   ],
+   "pubdate": "2025-08-00",
+   "title": [
+    "All-sky Kinematics of the Distant Halo: The Reflex Response to the LMC"
+   ],
+   "volume": "988",
+   "year": "2025"
   },
   {
    "bibcode": "2024MNRAS.530.2512L",
@@ -1703,37 +1801,79 @@
    "year": "2023"
   },
   {
-   "bibcode": "2025ApJ...988..156C",
+   "bibcode": "2025ApJ...978..152W",
    "author": [
-    "Chandra, Vedant",
-    "Naidu, Rohan P.",
+    "Woody, Rebecca",
     "Conroy, Charlie",
-    "Garavito-Camargo, Nicolas",
-    "Laporte, Chervin",
+    "Cargile, Phillip",
     "Bonaca, Ana",
-    "Cargile, Phillip A.",
-    "Cunningham, Emily",
+    "Chandra, Vedant",
     "Han, Jiwon Jesse",
     "Johnson, Benjamin D.",
-    "Rix, Hans-Walter",
-    "Ting, Yuan-Sen",
-    "Woody, Rebecca",
-    "Zaritsky, Dennis"
+    "Naidu, Rohan P.",
+    "Ting, Yuan-Sen"
    ],
    "doctype": "article",
    "page": [
-    "156"
+    "152"
    ],
    "pub": "The Astrophysical Journal",
    "pubnote": [
-    "32 pages, 22 figures. Accepted to ApJ; doi:10.3847/1538-4357/addab6"
+    "27 pages, 17 figures"
    ],
-   "pubdate": "2025-08-00",
+   "pubdate": "2025-01-00",
    "title": [
-    "All-sky Kinematics of the Distant Halo: The Reflex Response to the LMC"
+    "The Rapid Formation of the Metal-poor Milky Way"
    ],
-   "volume": "988",
+   "volume": "978",
    "year": "2025"
+  },
+  {
+   "bibcode": "2023MNRAS.525.3597I",
+   "author": [
+    "Inight, K.",
+    "G\u00e4nsicke, Boris T.",
+    "Schwope, A.",
+    "Anderson, S. F.",
+    "Badenes, C.",
+    "Breedt, E.",
+    "Chandra, V.",
+    "Davies, B. D. R.",
+    "Gentile Fusillo, N. P.",
+    "Green, M. J.",
+    "Hermes, J. J.",
+    "Huamani, I. Achaica",
+    "Hwang, H.",
+    "Knauff, K.",
+    "Kurpas, J.",
+    "Long, K. S.",
+    "Malanushenko, V.",
+    "Morrison, S.",
+    "Quiroz C., I. J.",
+    "Ramos, G. N. Aichele",
+    "Roman-Lopes, A.",
+    "Schreiber, M. R.",
+    "Standke, A.",
+    "St\u00fctz, L.",
+    "Thorstensen, J. R.",
+    "Toloza, O.",
+    "Tovmassian, G.",
+    "Zakamska, N. L."
+   ],
+   "doctype": "article",
+   "page": [
+    "3597"
+   ],
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "pubnote": [
+    "Accepted by MNRAS. Includes machine readable list of CVs; 2023MNRAS.525.3597I"
+   ],
+   "pubdate": "2023-11-00",
+   "title": [
+    "Cataclysmic Variables from Sloan Digital Sky Survey - V. The search for period bouncers continues"
+   ],
+   "volume": "525",
+   "year": "2023"
   },
   {
    "bibcode": "2026ApJ..1002L..41A",
@@ -1778,141 +1918,66 @@
    "year": "2026"
   },
   {
-   "bibcode": "2026ApJ..1000..151C",
+   "bibcode": "2022AJ....164..249H",
    "author": [
-    "Cohen, Roger E.",
-    "Gennaro, Mario",
-    "Correnti, Matteo",
-    "McQuinn, Kristen B. W.",
-    "Chandra, Vedant"
-   ],
-   "doctype": "article",
-   "page": [
-    "151"
-   ],
-   "pub": "The Astrophysical Journal",
-   "pubnote": [
-    "28 pages, 14 figures and 2 tables including appendices. ApJ in press"
-   ],
-   "pubdate": "2026-03-00",
-   "title": [
-    "The Stellar Initial Mass Function down To 0.16 M<SUB>\u2299</SUB> toward the Small Magellanic Cloud"
-   ],
-   "volume": "1000",
-   "year": "2026"
-  },
-  {
-   "bibcode": "2023ApJ...956..110C",
-   "author": [
-    "Chandra, Vedant",
-    "Naidu, Rohan P.",
-    "Conroy, Charlie",
-    "Bonaca, Ana",
-    "Zaritsky, Dennis",
-    "Cargile, Phillip A.",
-    "Caldwell, Nelson",
-    "Johnson, Benjamin D.",
     "Han, Jiwon Jesse",
-    "Ting, Yuan-Sen"
-   ],
-   "doctype": "article",
-   "page": [
-    "110"
-   ],
-   "pub": "The Astrophysical Journal",
-   "pubnote": [
-    "21 pages, 12 figures. Submitted to ApJ; doi:10.3847/1538-4357/acf7bf"
-   ],
-   "pubdate": "2023-10-00",
-   "title": [
-    "Discovery of the Magellanic Stellar Stream Out to 100 kpc"
-   ],
-   "volume": "956",
-   "year": "2023"
-  },
-  {
-   "bibcode": "2022arXiv220402989C",
-   "author": [
     "Conroy, Charlie",
-    "Weinberg, David H.",
-    "Naidu, Rohan P.",
-    "Buck, Tobias",
-    "Johnson, James W.",
-    "Cargile, Phillip",
-    "Bonaca, Ana",
-    "Caldwell, Nelson",
-    "Chandra, Vedant",
-    "Han, Jiwon Jesse",
     "Johnson, Benjamin D.",
     "Speagle, Joshua S.",
+    "Bonaca, Ana",
+    "Chandra, Vedant",
+    "Naidu, Rohan P.",
     "Ting, Yuan-Sen",
-    "Woody, Turner",
+    "Woody, Rebecca",
     "Zaritsky, Dennis"
    ],
-   "doctype": "eprint",
+   "doctype": "article",
    "page": [
-    "arXiv:2204.02989"
+    "249"
    ],
-   "pub": "arXiv e-prints",
+   "pub": "The Astronomical Journal",
    "pubnote": [
-    "14 pages, 11 figures, submitted to OJAp"
+    "Submitted to ApJ; comments warmly welcome; doi:10.3847/1538-3881/ac97e9"
    ],
-   "pubdate": "2022-04-00",
+   "pubdate": "2022-12-00",
    "title": [
-    "Birth of the Galactic Disk Revealed by the H3 Survey"
+    "The Stellar Halo of the Galaxy is Tilted and Doubly Broken"
    ],
+   "volume": "164",
    "year": "2022"
   },
   {
-   "bibcode": "2024ApJ...972...73S",
+   "bibcode": "2025ApJ...989...24C",
    "author": [
-    "Semenov, Vadim A.",
-    "Conroy, Charlie",
+    "Crumpler, Nicole R.",
     "Chandra, Vedant",
-    "Hernquist, Lars",
-    "Nelson, Dylan"
+    "Zakamska, Nadia L.",
+    "Adamane Pallathadka, Gautham",
+    "Arseneau, Stefan",
+    "Gentile Fusillo, Nicola",
+    "Hermes, J. J.",
+    "Badenes, Carles",
+    "Chakraborty, Priyanka",
+    "G\u00e4nsicke, Boris T.",
+    "Morrison, Sean",
+    "Rix, Hans-Walter",
+    "Schmidt, Stephen P.",
+    "Schwope, Axel",
+    "Stassun, Keivan G."
    ],
    "doctype": "article",
    "page": [
-    "73"
+    "24"
    ],
    "pub": "The Astrophysical Journal",
    "pubnote": [
-    "24 pages, 15 figures; accepted for publication in ApJ"
+    "ApJ 989 24 (2025); doi:10.3847/1538-4357/ade9a9"
    ],
-   "pubdate": "2024-09-00",
+   "pubdate": "2025-08-00",
    "title": [
-    "Formation of Galactic Disks. II. The Physical Drivers of Disk Spin-up"
+    "A Large Catalog of DA White Dwarf Characteristics Using SDSS and Gaia Observations"
    ],
-   "volume": "972",
-   "year": "2024"
-  },
-  {
-   "bibcode": "2025ApJ...978..152W",
-   "author": [
-    "Woody, Rebecca",
-    "Conroy, Charlie",
-    "Cargile, Phillip",
-    "Bonaca, Ana",
-    "Chandra, Vedant",
-    "Han, Jiwon Jesse",
-    "Johnson, Benjamin D.",
-    "Naidu, Rohan P.",
-    "Ting, Yuan-Sen"
-   ],
-   "doctype": "article",
-   "page": [
-    "152"
-   ],
-   "pub": "The Astrophysical Journal",
-   "pubnote": [
-    "27 pages, 17 figures"
-   ],
-   "pubdate": "2025-01-00",
-   "title": [
-    "The Rapid Formation of the Metal-poor Milky Way"
-   ],
-   "volume": "978",
+   "volume": "989",
    "year": "2025"
   },
   {
@@ -1945,6 +2010,109 @@
    ],
    "volume": "137",
    "year": "2025"
+  },
+  {
+   "bibcode": "2023ApJ...951...26C",
+   "author": [
+    "Chandra, Vedant",
+    "Naidu, Rohan P.",
+    "Conroy, Charlie",
+    "Ji, Alexander P.",
+    "Rix, Hans-Walter",
+    "Bonaca, Ana",
+    "Cargile, Phillip A.",
+    "Han, Jiwon Jesse",
+    "Johnson, Benjamin D.",
+    "Ting, Yuan-Sen",
+    "Woody, Rebecca",
+    "Zaritsky, Dennis"
+   ],
+   "doctype": "article",
+   "page": [
+    "26"
+   ],
+   "pub": "The Astrophysical Journal",
+   "pubnote": [
+    "22 pages, 10 figures. Accepted to ApJ; The Astrophysical Journal, 951, 26 (2023); doi:10.3847/1538-4357/accf13"
+   ],
+   "pubdate": "2023-07-00",
+   "title": [
+    "Distant Echoes of the Milky Way's Last Major Merger"
+   ],
+   "volume": "951",
+   "year": "2023"
+  },
+  {
+   "bibcode": "2026ApJ..1000..151C",
+   "author": [
+    "Cohen, Roger E.",
+    "Gennaro, Mario",
+    "Correnti, Matteo",
+    "McQuinn, Kristen B. W.",
+    "Chandra, Vedant"
+   ],
+   "doctype": "article",
+   "page": [
+    "151"
+   ],
+   "pub": "The Astrophysical Journal",
+   "pubnote": [
+    "28 pages, 14 figures and 2 tables including appendices. ApJ in press"
+   ],
+   "pubdate": "2026-03-00",
+   "title": [
+    "The Stellar Initial Mass Function down To 0.16 M<SUB>\u2299</SUB> toward the Small Magellanic Cloud"
+   ],
+   "volume": "1000",
+   "year": "2026"
+  },
+  {
+   "bibcode": "2024ApJ...972...73S",
+   "author": [
+    "Semenov, Vadim A.",
+    "Conroy, Charlie",
+    "Chandra, Vedant",
+    "Hernquist, Lars",
+    "Nelson, Dylan"
+   ],
+   "doctype": "article",
+   "page": [
+    "73"
+   ],
+   "pub": "The Astrophysical Journal",
+   "pubnote": [
+    "24 pages, 15 figures; accepted for publication in ApJ"
+   ],
+   "pubdate": "2024-09-00",
+   "title": [
+    "Formation of Galactic Disks. II. The Physical Drivers of Disk Spin-up"
+   ],
+   "volume": "972",
+   "year": "2024"
+  },
+  {
+   "bibcode": "2024ApJ...962...84S",
+   "author": [
+    "Semenov, Vadim A.",
+    "Conroy, Charlie",
+    "Chandra, Vedant",
+    "Hernquist, Lars",
+    "Nelson, Dylan"
+   ],
+   "doctype": "article",
+   "page": [
+    "84"
+   ],
+   "pub": "The Astrophysical Journal",
+   "pubnote": [
+    "19 pages, 13 figures + appendix; accepted for publication in ApJ; ApJ 962, 84 (2024); doi:10.3847/1538-4357/ad150a"
+   ],
+   "pubdate": "2024-02-00",
+   "title": [
+    "Formation of Galactic Disks. I. Why Did the Milky Way's Disk Form Unusually Early?"
+   ],
+   "volume": "962",
+   "year": "2024"
   },
   {
    "bibcode": "2025arXiv250411687A",
@@ -2015,190 +2183,75 @@
    "year": "2025"
   },
   {
-   "bibcode": "2022AJ....164..249H",
+   "bibcode": "2026arXiv260618332V",
    "author": [
-    "Han, Jiwon Jesse",
-    "Conroy, Charlie",
-    "Johnson, Benjamin D.",
-    "Speagle, Joshua S.",
-    "Bonaca, Ana",
-    "Chandra, Vedant",
-    "Naidu, Rohan P.",
-    "Ting, Yuan-Sen",
-    "Woody, Rebecca",
-    "Zaritsky, Dennis"
+    "Via Collaboration"
    ],
-   "doctype": "article",
+   "doctype": "eprint",
    "page": [
-    "249"
+    "arXiv:2606.18332"
    ],
-   "pub": "The Astronomical Journal",
+   "pub": "arXiv e-prints",
    "pubnote": [
-    "Submitted to ApJ; comments warmly welcome; doi:10.3847/1538-3881/ac97e9"
-   ],
-   "pubdate": "2022-12-00",
-   "title": [
-    "The Stellar Halo of the Galaxy is Tilted and Doubly Broken"
-   ],
-   "volume": "164",
-   "year": "2022"
-  },
-  {
-   "bibcode": "2023MNRAS.525.3597I",
-   "author": [
-    "Inight, K.",
-    "G\u00e4nsicke, Boris T.",
-    "Schwope, A.",
-    "Anderson, S. F.",
-    "Badenes, C.",
-    "Breedt, E.",
-    "Chandra, V.",
-    "Davies, B. D. R.",
-    "Gentile Fusillo, N. P.",
-    "Green, M. J.",
-    "Hermes, J. J.",
-    "Huamani, I. Achaica",
-    "Hwang, H.",
-    "Knauff, K.",
-    "Kurpas, J.",
-    "Long, K. S.",
-    "Malanushenko, V.",
-    "Morrison, S.",
-    "Quiroz C., I. J.",
-    "Ramos, G. N. Aichele",
-    "Roman-Lopes, A.",
-    "Schreiber, M. R.",
-    "Standke, A.",
-    "St\u00fctz, L.",
-    "Thorstensen, J. R.",
-    "Toloza, O.",
-    "Tovmassian, G.",
-    "Zakamska, N. L."
-   ],
-   "doctype": "article",
-   "page": [
-    "3597"
-   ],
-   "pub": "Monthly Notices of the Royal Astronomical Society",
-   "pubnote": [
-    "Accepted by MNRAS. Includes machine readable list of CVs; 2023MNRAS.525.3597I"
-   ],
-   "pubdate": "2023-11-00",
-   "title": [
-    "Cataclysmic Variables from Sloan Digital Sky Survey - V. The search for period bouncers continues"
-   ],
-   "volume": "525",
-   "year": "2023"
-  },
-  {
-   "bibcode": "2024ApJ...962...84S",
-   "author": [
-    "Semenov, Vadim A.",
-    "Conroy, Charlie",
-    "Chandra, Vedant",
-    "Hernquist, Lars",
-    "Nelson, Dylan"
-   ],
-   "doctype": "article",
-   "page": [
-    "84"
-   ],
-   "pub": "The Astrophysical Journal",
-   "pubnote": [
-    "19 pages, 13 figures + appendix; accepted for publication in ApJ; ApJ 962, 84 (2024); doi:10.3847/1538-4357/ad150a"
-   ],
-   "pubdate": "2024-02-00",
-   "title": [
-    "Formation of Galactic Disks. I. Why Did the Milky Way's Disk Form Unusually Early?"
-   ],
-   "volume": "962",
-   "year": "2024"
-  },
-  {
-   "bibcode": "2026MNRAS.550g1254B",
-   "author": [
-    "Brooks, Richard A. N.",
-    "Sanders, Jason L.",
-    "Chandra, Vedant",
-    "Garavito-Camargo, Nicol\u00e1s",
-    "Dillamore, Adam M.",
-    "Price-Whelan, Adrian M.",
-    "Ting, Yuan-Sen"
-   ],
-   "doctype": "article",
-   "page": [
-    "stag1254"
-   ],
-   "pub": "Monthly Notices of the Royal Astronomical Society",
-   "pubnote": [
-    "MNRAS accepted. 20 pages, 11 figures, 2 tables; http://arxiv.org/abs/2510.04735; Mon Not R Astron Soc (2026); doi:10.1093/mnras/stag1254"
-   ],
-   "pubdate": "2026-08-00",
-   "title": [
-    "The Milky Way\u2500Large Magellanic Cloud interaction with simulation-based inference"
-   ],
-   "volume": "550",
-   "year": "2026"
-  },
-  {
-   "bibcode": "2025ApJ...989...24C",
-   "author": [
-    "Crumpler, Nicole R.",
-    "Chandra, Vedant",
-    "Zakamska, Nadia L.",
-    "Adamane Pallathadka, Gautham",
-    "Arseneau, Stefan",
-    "Gentile Fusillo, Nicola",
-    "Hermes, J. J.",
-    "Badenes, Carles",
-    "Chakraborty, Priyanka",
-    "G\u00e4nsicke, Boris T.",
-    "Morrison, Sean",
-    "Rix, Hans-Walter",
-    "Schmidt, Stephen P.",
-    "Schwope, Axel",
-    "Stassun, Keivan G."
-   ],
-   "doctype": "article",
-   "page": [
-    "24"
-   ],
-   "pub": "The Astrophysical Journal",
-   "pubnote": [
-    "ApJ 989 24 (2025); doi:10.3847/1538-4357/ade9a9"
-   ],
-   "pubdate": "2025-08-00",
-   "title": [
-    "A Large Catalog of DA White Dwarf Characteristics Using SDSS and Gaia Observations"
-   ],
-   "volume": "989",
-   "year": "2025"
-  },
-  {
-   "bibcode": "2026ApJ..1003..188P",
-   "author": [
-    "Phillips, Anya",
-    "Conroy, Charlie",
-    "Nibauer, Jacob",
-    "Wang, Long",
-    "Chandra, Vedant",
-    "Bonaca, Ana",
-    "Strader, Jay",
-    "MacLeod, Morgan"
-   ],
-   "doctype": "article",
-   "page": [
-    "188"
-   ],
-   "pub": "The Astrophysical Journal",
-   "pubnote": [
-    "Accepted version; now published in ApJ, see http://iopscience.iop.org/article/10.3847/1538-4357/ae680b; http://arxiv.org/abs/2603.06790; ApJ, 1003(2), 188 (2026); doi:10.3847/1538-4357/ae680b"
+    "101 pages, 50 figures; via-project.org; http://arxiv.org/abs/2606.18332"
    ],
    "pubdate": "2026-06-00",
    "title": [
-    "The Binary Properties of Stellar Streams Are Set by Cluster Dynamics"
+    "The Via Project: Overview of the Science, Instrument, and Survey"
    ],
-   "volume": "1003",
+   "year": "2026"
+  },
+  {
+   "bibcode": "2024ApJS..272....2L",
+   "author": [
+    "Li, Jiadong",
+    "Wong, Kaze W. K.",
+    "Hogg, David W.",
+    "Rix, Hans-Walter",
+    "Chandra, Vedant"
+   ],
+   "doctype": "article",
+   "page": [
+    "2"
+   ],
+   "pub": "The Astrophysical Journal Supplement Series",
+   "pubnote": [
+    "29 pages, 19 figures, submitted to ApJS"
+   ],
+   "pubdate": "2024-05-00",
+   "title": [
+    "AspGap: Augmented Stellar Parameters and Abundances for 37 Million Red Giant Branch Stars from Gaia XP Low-resolution Spectra"
+   ],
+   "volume": "272",
+   "year": "2024"
+  },
+  {
+   "bibcode": "2026ApJ..1000L..44L",
+   "author": [
+    "Lucey, Madeline",
+    "Chandra, Vedant",
+    "Ji, Alexander P.",
+    "Casey, Andrew R.",
+    "Nidever, David",
+    "Morrison, Sean",
+    "Sanderson, Robyn E.",
+    "Oden, Slater",
+    "Fern\u00e1ndez-Trincado, Jos\u00e9 G.",
+    "Limberg, Guilherme"
+   ],
+   "doctype": "article",
+   "page": [
+    "L44"
+   ],
+   "pub": "The Astrophysical Journal Letters",
+   "pubnote": [
+    "15 pages, 10 figures, 1 table, accepted to ApJL, comments welcome!"
+   ],
+   "pubdate": "2026-04-00",
+   "title": [
+    "Discovery of the First Five Carbon-enhanced Metal-poor Stars in the LMC"
+   ],
+   "volume": "1000",
    "year": "2026"
   },
   {
@@ -2262,35 +2315,6 @@
    "year": "2026"
   },
   {
-   "bibcode": "2026ApJ..1000L..44L",
-   "author": [
-    "Lucey, Madeline",
-    "Chandra, Vedant",
-    "Ji, Alexander P.",
-    "Casey, Andrew R.",
-    "Nidever, David",
-    "Morrison, Sean",
-    "Sanderson, Robyn E.",
-    "Oden, Slater",
-    "Fern\u00e1ndez-Trincado, Jos\u00e9 G.",
-    "Limberg, Guilherme"
-   ],
-   "doctype": "article",
-   "page": [
-    "L44"
-   ],
-   "pub": "The Astrophysical Journal Letters",
-   "pubnote": [
-    "15 pages, 10 figures, 1 table, accepted to ApJL, comments welcome!"
-   ],
-   "pubdate": "2026-04-00",
-   "title": [
-    "Discovery of the First Five Carbon-enhanced Metal-poor Stars in the LMC"
-   ],
-   "volume": "1000",
-   "year": "2026"
-  },
-  {
    "bibcode": "2026ApJ...999..251A",
    "author": [
     "Adamane Pallathadka, Gautham",
@@ -2326,84 +2350,86 @@
    "year": "2026"
   },
   {
-   "bibcode": "2023ApJ...951...26C",
-   "author": [
-    "Chandra, Vedant",
-    "Naidu, Rohan P.",
-    "Conroy, Charlie",
-    "Ji, Alexander P.",
-    "Rix, Hans-Walter",
-    "Bonaca, Ana",
-    "Cargile, Phillip A.",
-    "Han, Jiwon Jesse",
-    "Johnson, Benjamin D.",
-    "Ting, Yuan-Sen",
-    "Woody, Rebecca",
-    "Zaritsky, Dennis"
-   ],
-   "doctype": "article",
-   "page": [
-    "26"
-   ],
-   "pub": "The Astrophysical Journal",
-   "pubnote": [
-    "22 pages, 10 figures. Accepted to ApJ; The Astrophysical Journal, 951, 26 (2023); doi:10.3847/1538-4357/accf13"
-   ],
-   "pubdate": "2023-07-00",
-   "title": [
-    "Distant Echoes of the Milky Way's Last Major Merger"
-   ],
-   "volume": "951",
-   "year": "2023"
-  },
-  {
-   "bibcode": "2025ApJ...979..136F",
-   "author": [
-    "Frankel, Neige",
-    "Andrae, Rene",
-    "Rix, Hans-Walter",
-    "Povick, Joshua",
-    "Chandra, Vedant"
-   ],
-   "doctype": "article",
-   "page": [
-    "136"
-   ],
-   "pub": "The Astrophysical Journal",
-   "pubnote": [
-    "Submitted to ApJ; constructive comments would be appreciated"
-   ],
-   "pubdate": "2025-02-00",
-   "title": [
-    "What Does the LMC Look Like? It Depends on [M/H] and Age"
-   ],
-   "volume": "979",
-   "year": "2025"
-  },
-  {
-   "bibcode": "2026MNRAS.549ag926B",
+   "bibcode": "2026MNRAS.550g1254B",
    "author": [
     "Brooks, Richard A. N.",
     "Sanders, Jason L.",
-    "Dillamore, Adam M.",
-    "Garavito-Camargo, Nicol\u00e1s",
     "Chandra, Vedant",
+    "Garavito-Camargo, Nicol\u00e1s",
+    "Dillamore, Adam M.",
     "Price-Whelan, Adrian M.",
-    "Cargile, Phillip"
+    "Ting, Yuan-Sen"
    ],
    "doctype": "article",
    "page": [
-    "stag926"
+    "stag1254"
    ],
    "pub": "Monthly Notices of the Royal Astronomical Society",
    "pubnote": [
-    "MNRAS accepted. 17 pages, 12 figures, 2 tables. arXiv admin note: text overlap with arXiv:2510.04735; http://arxiv.org/abs/2603.08788; Mon Not R Astron Soc (2026); doi:10.1093/mnras/stag926"
+    "MNRAS accepted. 20 pages, 11 figures, 2 tables; http://arxiv.org/abs/2510.04735; Mon Not R Astron Soc (2026); doi:10.1093/mnras/stag1254"
    ],
-   "pubdate": "2026-07-00",
+   "pubdate": "2026-08-00",
    "title": [
-    "Quantifying the Milky Way, LMC and their interaction using all-sky kinematics of outer halo stars"
+    "The Milky Way\u2500Large Magellanic Cloud interaction with simulation-based inference"
    ],
-   "volume": "549",
+   "volume": "550",
+   "year": "2026"
+  },
+  {
+   "bibcode": "2022arXiv220409057N",
+   "author": [
+    "Naidu, Rohan P.",
+    "Conroy, Charlie",
+    "Bonaca, Ana",
+    "Zaritsky, Dennis",
+    "Ting, Yuan-Sen",
+    "Caldwell, Nelson",
+    "Cargile, Phillip A.",
+    "Speagle, Joshua S.",
+    "Chandra, Vedant",
+    "Johnson, Benjamin D.",
+    "Woody, Turner",
+    "Han, Jiwon Jesse"
+   ],
+   "doctype": "eprint",
+   "page": [
+    "arXiv:2204.09057"
+   ],
+   "pub": "arXiv e-prints",
+   "pubnote": [
+    "Submitted to ApJ. Tables 1 &amp; 2 summarize properties of disrupted &amp; surviving dwarfs. Fig. 2 plots the mass-metallicity and mass-$\\alpha$ relations, Fig. 3 shows the correlation between $\\Delta$[Fe/H] and [$\\alpha$/Fe], and Fig. 4 might delight dwarf-quenching enthusiasts. Comments warmly welcomed and greatly appreciated!"
+   ],
+   "pubdate": "2022-04-00",
+   "title": [
+    "Live Fast, Die $\\alpha$-Enhanced: The Mass-Metallicity-$\\alpha$ Relation of the Milky Way's Disrupted Dwarf Galaxies"
+   ],
+   "year": "2022"
+  },
+  {
+   "bibcode": "2026ApJ..1003..188P",
+   "author": [
+    "Phillips, Anya",
+    "Conroy, Charlie",
+    "Nibauer, Jacob",
+    "Wang, Long",
+    "Chandra, Vedant",
+    "Bonaca, Ana",
+    "Strader, Jay",
+    "MacLeod, Morgan"
+   ],
+   "doctype": "article",
+   "page": [
+    "188"
+   ],
+   "pub": "The Astrophysical Journal",
+   "pubnote": [
+    "Accepted version; now published in ApJ, see http://iopscience.iop.org/article/10.3847/1538-4357/ae680b; http://arxiv.org/abs/2603.06790; ApJ, 1003(2), 188 (2026); doi:10.3847/1538-4357/ae680b"
+   ],
+   "pubdate": "2026-06-00",
+   "title": [
+    "The Binary Properties of Stellar Streams Are Set by Cluster Dynamics"
+   ],
+   "volume": "1003",
    "year": "2026"
   },
   {
@@ -2457,109 +2483,6 @@
    "year": "2026"
   },
   {
-   "bibcode": "2026arXiv260618332V",
-   "author": [
-    "Via Collaboration"
-   ],
-   "doctype": "eprint",
-   "page": [
-    "arXiv:2606.18332"
-   ],
-   "pub": "arXiv e-prints",
-   "pubnote": [
-    "101 pages, 50 figures; via-project.org; http://arxiv.org/abs/2606.18332"
-   ],
-   "pubdate": "2026-06-00",
-   "title": [
-    "The Via Project: Overview of the Science, Instrument, and Survey"
-   ],
-   "year": "2026"
-  },
-  {
-   "bibcode": "2022arXiv220409057N",
-   "author": [
-    "Naidu, Rohan P.",
-    "Conroy, Charlie",
-    "Bonaca, Ana",
-    "Zaritsky, Dennis",
-    "Ting, Yuan-Sen",
-    "Caldwell, Nelson",
-    "Cargile, Phillip A.",
-    "Speagle, Joshua S.",
-    "Chandra, Vedant",
-    "Johnson, Benjamin D.",
-    "Woody, Turner",
-    "Han, Jiwon Jesse"
-   ],
-   "doctype": "eprint",
-   "page": [
-    "arXiv:2204.09057"
-   ],
-   "pub": "arXiv e-prints",
-   "pubnote": [
-    "Submitted to ApJ. Tables 1 &amp; 2 summarize properties of disrupted &amp; surviving dwarfs. Fig. 2 plots the mass-metallicity and mass-$\\alpha$ relations, Fig. 3 shows the correlation between $\\Delta$[Fe/H] and [$\\alpha$/Fe], and Fig. 4 might delight dwarf-quenching enthusiasts. Comments warmly welcomed and greatly appreciated!"
-   ],
-   "pubdate": "2022-04-00",
-   "title": [
-    "Live Fast, Die $\\alpha$-Enhanced: The Mass-Metallicity-$\\alpha$ Relation of the Milky Way's Disrupted Dwarf Galaxies"
-   ],
-   "year": "2022"
-  },
-  {
-   "bibcode": "2024ApJS..272....2L",
-   "author": [
-    "Li, Jiadong",
-    "Wong, Kaze W. K.",
-    "Hogg, David W.",
-    "Rix, Hans-Walter",
-    "Chandra, Vedant"
-   ],
-   "doctype": "article",
-   "page": [
-    "2"
-   ],
-   "pub": "The Astrophysical Journal Supplement Series",
-   "pubnote": [
-    "29 pages, 19 figures, submitted to ApJS"
-   ],
-   "pubdate": "2024-05-00",
-   "title": [
-    "AspGap: Augmented Stellar Parameters and Abundances for 37 Million Red Giant Branch Stars from Gaia XP Low-resolution Spectra"
-   ],
-   "volume": "272",
-   "year": "2024"
-  },
-  {
-   "bibcode": "2024ApJ...977..237C",
-   "author": [
-    "Crumpler, Nicole R.",
-    "Chandra, Vedant",
-    "Zakamska, Nadia L.",
-    "Adamane Pallathadka, Gautham",
-    "Arseneau, Stefan",
-    "Gentile Fusillo, Nicola",
-    "Hermes, J. J.",
-    "Badenes, Carles",
-    "Chakraborty, Priyanka",
-    "G\u00e4nsicke, Boris T.",
-    "Schmidt, Stephen P."
-   ],
-   "doctype": "article",
-   "page": [
-    "237"
-   ],
-   "pub": "The Astrophysical Journal",
-   "pubnote": [
-    "ApJ 977 237 (2024); doi:10.3847/1538-4357/ad8ddc"
-   ],
-   "pubdate": "2024-12-00",
-   "title": [
-    "Detection of the Temperature Dependence of the White Dwarf Mass\u2500Radius Relation with Gravitational Redshifts"
-   ],
-   "volume": "977",
-   "year": "2024"
-  },
-  {
    "bibcode": "2025ApJ...985..221B",
    "author": [
     "Beane, Angus",
@@ -2583,6 +2506,120 @@
    ],
    "volume": "985",
    "year": "2025"
+  },
+  {
+   "bibcode": "2026MNRAS.549ag926B",
+   "author": [
+    "Brooks, Richard A. N.",
+    "Sanders, Jason L.",
+    "Dillamore, Adam M.",
+    "Garavito-Camargo, Nicol\u00e1s",
+    "Chandra, Vedant",
+    "Price-Whelan, Adrian M.",
+    "Cargile, Phillip"
+   ],
+   "doctype": "article",
+   "page": [
+    "stag926"
+   ],
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "pubnote": [
+    "MNRAS accepted. 17 pages, 12 figures, 2 tables. arXiv admin note: text overlap with arXiv:2510.04735; http://arxiv.org/abs/2603.08788; Mon Not R Astron Soc (2026); doi:10.1093/mnras/stag926"
+   ],
+   "pubdate": "2026-07-00",
+   "title": [
+    "Quantifying the Milky Way, LMC and their interaction using all-sky kinematics of outer halo stars"
+   ],
+   "volume": "549",
+   "year": "2026"
+  },
+  {
+   "bibcode": "2025ApJ...979..136F",
+   "author": [
+    "Frankel, Neige",
+    "Andrae, Rene",
+    "Rix, Hans-Walter",
+    "Povick, Joshua",
+    "Chandra, Vedant"
+   ],
+   "doctype": "article",
+   "page": [
+    "136"
+   ],
+   "pub": "The Astrophysical Journal",
+   "pubnote": [
+    "Submitted to ApJ; constructive comments would be appreciated"
+   ],
+   "pubdate": "2025-02-00",
+   "title": [
+    "What Does the LMC Look Like? It Depends on [M/H] and Age"
+   ],
+   "volume": "979",
+   "year": "2025"
+  },
+  {
+   "bibcode": "2022ApJ...926L..36N",
+   "author": [
+    "Naidu, Rohan P.",
+    "Ji, Alexander P.",
+    "Conroy, Charlie",
+    "Bonaca, Ana",
+    "Ting, Yuan-Sen",
+    "Zaritsky, Dennis",
+    "van Son, Lieke A. C.",
+    "Broekgaarden, Floor S.",
+    "Tacchella, Sandro",
+    "Chandra, Vedant",
+    "Caldwell, Nelson",
+    "Cargile, Phillip",
+    "Speagle, Joshua S."
+   ],
+   "doctype": "article",
+   "page": [
+    "L36"
+   ],
+   "pub": "The Astrophysical Journal Letters",
+   "pubnote": [
+    "Submitted to ApJL. Figure 3 shows the key empirical result, and Figure 5 summarizes the proposed scenario. Comments very welcome!; doi:10.3847/2041-8213/ac5589"
+   ],
+   "pubdate": "2022-02-00",
+   "title": [
+    "Evidence from Disrupted Halo Dwarfs that r-process Enrichment via Neutron Star Mergers is Delayed by \u2273500 Myr"
+   ],
+   "volume": "926",
+   "year": "2022"
+  },
+  {
+   "bibcode": "2024ApJ...963...17A",
+   "author": [
+    "Arseneau, Stefan",
+    "Chandra, Vedant",
+    "Hwang, Hsiang-Chih",
+    "Zakamska, Nadia L.",
+    "Pallathadka, Gautham Adamane",
+    "Crumpler, Nicole R.",
+    "Hermes, J. J.",
+    "El-Badry, Kareem",
+    "Rix, Hans-Walter",
+    "Stassun, Keivan G.",
+    "G\u00e4nsicke, Boris T.",
+    "Brownstein, Joel R.",
+    "Morrison, Sean"
+   ],
+   "doctype": "article",
+   "page": [
+    "17"
+   ],
+   "pub": "The Astrophysical Journal",
+   "pubnote": [
+    "12 pages, 9 figures"
+   ],
+   "pubdate": "2024-03-00",
+   "title": [
+    "Measuring the Mass\u2500Radius Relation of White Dwarfs Using Wide Binaries"
+   ],
+   "volume": "963",
+   "year": "2024"
   },
   {
    "bibcode": "2025OJAp....8E..16Z",
@@ -2638,59 +2675,34 @@
    "year": "2026"
   },
   {
-   "bibcode": "2024ApJ...963...17A",
+   "bibcode": "2024ApJ...977..237C",
    "author": [
-    "Arseneau, Stefan",
-    "Chandra, Vedant",
-    "Hwang, Hsiang-Chih",
-    "Zakamska, Nadia L.",
-    "Pallathadka, Gautham Adamane",
     "Crumpler, Nicole R.",
-    "Hermes, J. J.",
-    "El-Badry, Kareem",
-    "Rix, Hans-Walter",
-    "Stassun, Keivan G.",
-    "G\u00e4nsicke, Boris T.",
-    "Brownstein, Joel R.",
-    "Morrison, Sean"
-   ],
-   "doctype": "article",
-   "page": [
-    "17"
-   ],
-   "pub": "The Astrophysical Journal",
-   "pubnote": [
-    "12 pages, 9 figures"
-   ],
-   "pubdate": "2024-03-00",
-   "title": [
-    "Measuring the Mass\u2500Radius Relation of White Dwarfs Using Wide Binaries"
-   ],
-   "volume": "963",
-   "year": "2024"
-  },
-  {
-   "bibcode": "2020ApJ...899..146C",
-   "author": [
     "Chandra, Vedant",
-    "Hwang, Hsiang-Chih",
     "Zakamska, Nadia L.",
-    "Cheng, Sihao"
+    "Adamane Pallathadka, Gautham",
+    "Arseneau, Stefan",
+    "Gentile Fusillo, Nicola",
+    "Hermes, J. J.",
+    "Badenes, Carles",
+    "Chakraborty, Priyanka",
+    "G\u00e4nsicke, Boris T.",
+    "Schmidt, Stephen P."
    ],
    "doctype": "article",
    "page": [
-    "146"
+    "237"
    ],
    "pub": "The Astrophysical Journal",
    "pubnote": [
-    "11 pages, 5 figures. Accepted to ApJ; corrected typos, added a reference and DOI; doi:10.3847/1538-4357/aba8a2"
+    "ApJ 977 237 (2024); doi:10.3847/1538-4357/ad8ddc"
    ],
-   "pubdate": "2020-08-00",
+   "pubdate": "2024-12-00",
    "title": [
-    "A Gravitational Redshift Measurement of the White Dwarf Mass-Radius Relation"
+    "Detection of the Temperature Dependence of the White Dwarf Mass\u2500Radius Relation with Gravitational Redshifts"
    ],
-   "volume": "899",
-   "year": "2020"
+   "volume": "977",
+   "year": "2024"
   },
   {
    "bibcode": "2024AJ....167..173S",
@@ -2718,169 +2730,27 @@
    "year": "2024"
   },
   {
-   "bibcode": "2025ApJ...991..190A",
-   "author": [
-    "Arseneau, Stefan M.",
-    "Hermes, J. J.",
-    "Zakamska, Nadia L.",
-    "El-Badry, Kareem",
-    "Crumpler, Nicole R.",
-    "Chandra, Vedant",
-    "Adamane Pallathadka, Gautham",
-    "Badenes, Carles",
-    "G\u00e4nsicke, Boris T.",
-    "Fusillo, Nicola Gentile"
-   ],
-   "doctype": "article",
-   "page": [
-    "190"
-   ],
-   "pub": "The Astrophysical Journal",
-   "pubnote": [
-    "17 pages, 11 figures, 2 tables, accepted for publication in ApJ; doi:10.3847/1538-4357/adf8dd"
-   ],
-   "pubdate": "2025-10-00",
-   "title": [
-    "Resolution-corrected White Dwarf Gravitational Redshifts Validate Fifth-generation Sloan Digital Sky Survey Wavelength Calibration and Enable Accurate Mass\u2500Radius Tests"
-   ],
-   "volume": "991",
-   "year": "2025"
-  },
-  {
-   "bibcode": "2025MNRAS.537.3234T",
-   "author": [
-    "Tovmassian, Gagik",
-    "Inight, Keith",
-    "Pala, Anna Francesca",
-    "G\u00e4nsicke, Boris T.",
-    "Chandra, Vedant",
-    "Green, Matthew",
-    "Toloza, Odette",
-    "Schreiber, Matthias R."
-   ],
-   "doctype": "article",
-   "page": [
-    "3234"
-   ],
-   "pub": "Monthly Notices of the Royal Astronomical Society",
-   "pubnote": [
-    "The manuscript has been accepted for publication in Monthly Notices of the Royal Astronomical Society Main Journal. Accepted 2025 January 30. Received 2025 January 30; in original form 2024 June 25"
-   ],
-   "pubdate": "2025-03-00",
-   "title": [
-    "V498 Hya, a new candidate for a period bouncer cataclysmic variable"
-   ],
-   "volume": "537",
-   "year": "2025"
-  },
-  {
-   "bibcode": "2020MNRAS.497.2688C",
+   "bibcode": "2020ApJ...899..146C",
    "author": [
     "Chandra, Vedant",
     "Hwang, Hsiang-Chih",
     "Zakamska, Nadia L.",
-    "Budav\u00e1ri, Tam\u00e1s"
+    "Cheng, Sihao"
    ],
    "doctype": "article",
    "page": [
-    "2688"
+    "146"
    ],
-   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "pub": "The Astrophysical Journal",
    "pubnote": [
-    "11 pages, 7 figures. Accepted for publication in MNRAS; updated references; doi:10.1093/mnras/staa2165"
+    "11 pages, 5 figures. Accepted to ApJ; corrected typos, added a reference and DOI; doi:10.3847/1538-4357/aba8a2"
    ],
-   "pubdate": "2020-09-00",
+   "pubdate": "2020-08-00",
    "title": [
-    "Computational tools for the spectroscopic analysis of white dwarfs"
+    "A Gravitational Redshift Measurement of the White Dwarf Mass-Radius Relation"
    ],
-   "volume": "497",
+   "volume": "899",
    "year": "2020"
-  },
-  {
-   "bibcode": "2024ApJ...968...42A",
-   "author": [
-    "Adamane Pallathadka, Gautham",
-    "Chandra, Vedant",
-    "Zakamska, Nadia L.",
-    "Hwang, Hsiang-Chih",
-    "Zenati, Yossef",
-    "Hermes, J. J.",
-    "El-Badry, Kareem",
-    "G\u00e4nsicke, Boris T.",
-    "Morrison, Sean",
-    "Crumpler, Nicole R.",
-    "Arseneau, Stefan"
-   ],
-   "doctype": "article",
-   "page": [
-    "42"
-   ],
-   "pub": "The Astrophysical Journal",
-   "pubnote": [
-    "Published in ApJ; The Astrophysical Journal, 2024, Volume 968, Number 1, Pages 42; doi:10.3847/1538-4357/ad3e86"
-   ],
-   "pubdate": "2024-06-00",
-   "title": [
-    "Discovery of a Proto\u2500White Dwarf with a Massive Unseen Companion"
-   ],
-   "volume": "968",
-   "year": "2024"
-  },
-  {
-   "bibcode": "2021MNRAS.503.3975P",
-   "author": [
-    "Petrosky, Evan",
-    "Hwang, Hsiang-Chih",
-    "Zakamska, Nadia L.",
-    "Chandra, Vedant",
-    "Hill, Matthew J."
-   ],
-   "doctype": "article",
-   "page": [
-    "3975"
-   ],
-   "pub": "Monthly Notices of the Royal Astronomical Society",
-   "pubnote": [
-    "23 pages, 15 figures. Accepted for Publication in MNRAS. The full catalog of WISE variables, periodic variables, and binaries is available at https://zakamska.johnshopkins.edu/data.htm; doi:10.1093/mnras/stab592"
-   ],
-   "pubdate": "2021-05-00",
-   "title": [
-    "Variability, periodicity, and contact binaries in WISE"
-   ],
-   "volume": "503",
-   "year": "2021"
-  },
-  {
-   "bibcode": "2022ApJ...926L..36N",
-   "author": [
-    "Naidu, Rohan P.",
-    "Ji, Alexander P.",
-    "Conroy, Charlie",
-    "Bonaca, Ana",
-    "Ting, Yuan-Sen",
-    "Zaritsky, Dennis",
-    "van Son, Lieke A. C.",
-    "Broekgaarden, Floor S.",
-    "Tacchella, Sandro",
-    "Chandra, Vedant",
-    "Caldwell, Nelson",
-    "Cargile, Phillip",
-    "Speagle, Joshua S."
-   ],
-   "doctype": "article",
-   "page": [
-    "L36"
-   ],
-   "pub": "The Astrophysical Journal Letters",
-   "pubnote": [
-    "Submitted to ApJL. Figure 3 shows the key empirical result, and Figure 5 summarizes the proposed scenario. Comments very welcome!; doi:10.3847/2041-8213/ac5589"
-   ],
-   "pubdate": "2022-02-00",
-   "title": [
-    "Evidence from Disrupted Halo Dwarfs that r-process Enrichment via Neutron Star Mergers is Delayed by \u2273500 Myr"
-   ],
-   "volume": "926",
-   "year": "2022"
   },
   {
    "bibcode": "2022ApJ...934...14H",
@@ -2914,6 +2784,139 @@
    "year": "2022"
   },
   {
+   "bibcode": "2025MNRAS.537.3234T",
+   "author": [
+    "Tovmassian, Gagik",
+    "Inight, Keith",
+    "Pala, Anna Francesca",
+    "G\u00e4nsicke, Boris T.",
+    "Chandra, Vedant",
+    "Green, Matthew",
+    "Toloza, Odette",
+    "Schreiber, Matthias R."
+   ],
+   "doctype": "article",
+   "page": [
+    "3234"
+   ],
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "pubnote": [
+    "The manuscript has been accepted for publication in Monthly Notices of the Royal Astronomical Society Main Journal. Accepted 2025 January 30. Received 2025 January 30; in original form 2024 June 25"
+   ],
+   "pubdate": "2025-03-00",
+   "title": [
+    "V498 Hya, a new candidate for a period bouncer cataclysmic variable"
+   ],
+   "volume": "537",
+   "year": "2025"
+  },
+  {
+   "bibcode": "2025ApJ...991..190A",
+   "author": [
+    "Arseneau, Stefan M.",
+    "Hermes, J. J.",
+    "Zakamska, Nadia L.",
+    "El-Badry, Kareem",
+    "Crumpler, Nicole R.",
+    "Chandra, Vedant",
+    "Adamane Pallathadka, Gautham",
+    "Badenes, Carles",
+    "G\u00e4nsicke, Boris T.",
+    "Fusillo, Nicola Gentile"
+   ],
+   "doctype": "article",
+   "page": [
+    "190"
+   ],
+   "pub": "The Astrophysical Journal",
+   "pubnote": [
+    "17 pages, 11 figures, 2 tables, accepted for publication in ApJ; doi:10.3847/1538-4357/adf8dd"
+   ],
+   "pubdate": "2025-10-00",
+   "title": [
+    "Resolution-corrected White Dwarf Gravitational Redshifts Validate Fifth-generation Sloan Digital Sky Survey Wavelength Calibration and Enable Accurate Mass\u2500Radius Tests"
+   ],
+   "volume": "991",
+   "year": "2025"
+  },
+  {
+   "bibcode": "2024ApJ...968...42A",
+   "author": [
+    "Adamane Pallathadka, Gautham",
+    "Chandra, Vedant",
+    "Zakamska, Nadia L.",
+    "Hwang, Hsiang-Chih",
+    "Zenati, Yossef",
+    "Hermes, J. J.",
+    "El-Badry, Kareem",
+    "G\u00e4nsicke, Boris T.",
+    "Morrison, Sean",
+    "Crumpler, Nicole R.",
+    "Arseneau, Stefan"
+   ],
+   "doctype": "article",
+   "page": [
+    "42"
+   ],
+   "pub": "The Astrophysical Journal",
+   "pubnote": [
+    "Published in ApJ; The Astrophysical Journal, 2024, Volume 968, Number 1, Pages 42; doi:10.3847/1538-4357/ad3e86"
+   ],
+   "pubdate": "2024-06-00",
+   "title": [
+    "Discovery of a Proto\u2500White Dwarf with a Massive Unseen Companion"
+   ],
+   "volume": "968",
+   "year": "2024"
+  },
+  {
+   "bibcode": "2020MNRAS.497.2688C",
+   "author": [
+    "Chandra, Vedant",
+    "Hwang, Hsiang-Chih",
+    "Zakamska, Nadia L.",
+    "Budav\u00e1ri, Tam\u00e1s"
+   ],
+   "doctype": "article",
+   "page": [
+    "2688"
+   ],
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "pubnote": [
+    "11 pages, 7 figures. Accepted for publication in MNRAS; updated references; doi:10.1093/mnras/staa2165"
+   ],
+   "pubdate": "2020-09-00",
+   "title": [
+    "Computational tools for the spectroscopic analysis of white dwarfs"
+   ],
+   "volume": "497",
+   "year": "2020"
+  },
+  {
+   "bibcode": "2021MNRAS.503.3975P",
+   "author": [
+    "Petrosky, Evan",
+    "Hwang, Hsiang-Chih",
+    "Zakamska, Nadia L.",
+    "Chandra, Vedant",
+    "Hill, Matthew J."
+   ],
+   "doctype": "article",
+   "page": [
+    "3975"
+   ],
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "pubnote": [
+    "23 pages, 15 figures. Accepted for Publication in MNRAS. The full catalog of WISE variables, periodic variables, and binaries is available at https://zakamska.johnshopkins.edu/data.htm; doi:10.1093/mnras/stab592"
+   ],
+   "pubdate": "2021-05-00",
+   "title": [
+    "Variability, periodicity, and contact binaries in WISE"
+   ],
+   "volume": "503",
+   "year": "2021"
+  },
+  {
    "bibcode": "2024arXiv240612969H",
    "author": [
     "Han, Jiwon Jesse",
@@ -2937,6 +2940,29 @@
     "Our Halo of Ice and Fire: Strong Kinematic Asymmetries in the Galactic Halo"
    ],
    "year": "2024"
+  },
+  {
+   "bibcode": "2021ApJ...923L..34B",
+   "author": [
+    "Bauer, Evan B.",
+    "Chandra, Vedant",
+    "Shen, Ken J.",
+    "Hermes, J. J."
+   ],
+   "doctype": "article",
+   "page": [
+    "L34"
+   ],
+   "pub": "The Astrophysical Journal Letters",
+   "pubnote": [
+    "8 pages, 4 figures, accepted for publication in ApJL; doi:10.3847/2041-8213/ac432d"
+   ],
+   "pubdate": "2021-12-00",
+   "title": [
+    "Masses of White Dwarf Binary Companions to Type Ia Supernovae Measured from Runaway Velocities"
+   ],
+   "volume": "923",
+   "year": "2021"
   },
   {
    "bibcode": "2021ApJ...921..160C",
@@ -2970,29 +2996,6 @@
     "A 99 minute Double-lined White Dwarf Binary from SDSS-V"
    ],
    "volume": "921",
-   "year": "2021"
-  },
-  {
-   "bibcode": "2021ApJ...923L..34B",
-   "author": [
-    "Bauer, Evan B.",
-    "Chandra, Vedant",
-    "Shen, Ken J.",
-    "Hermes, J. J."
-   ],
-   "doctype": "article",
-   "page": [
-    "L34"
-   ],
-   "pub": "The Astrophysical Journal Letters",
-   "pubnote": [
-    "8 pages, 4 figures, accepted for publication in ApJL; doi:10.3847/2041-8213/ac432d"
-   ],
-   "pubdate": "2021-12-00",
-   "title": [
-    "Masses of White Dwarf Binary Companions to Type Ia Supernovae Measured from Runaway Velocities"
-   ],
-   "volume": "923",
    "year": "2021"
   },
   {
@@ -3293,30 +3296,6 @@
    "year": "2026"
   },
   {
-   "bibcode": "2026arXiv261215636T",
-   "author": [
-    "Tavangar, Kiyan",
-    "Price-Whelan, Adrian M.",
-    "Chandra, Vedant",
-    "Starkman, Nathaniel",
-    "Nibauer, Jacob",
-    "Johnston, Kathryn V."
-   ],
-   "doctype": "eprint",
-   "page": [
-    "arXiv:2612.15636"
-   ],
-   "pub": "arXiv e-prints",
-   "pubnote": [
-    "Submitted to ApJ Letters. Comments welcome!; http://arxiv.org/abs/2612.15636"
-   ],
-   "pubdate": "2026-12-00",
-   "title": [
-    "A spur enters the fray: a new off-track feature in ATLAS--Aliqa Uma from Gaia DR4 and DES"
-   ],
-   "year": "2026"
-  },
-  {
    "bibcode": "2026arXiv261200209C",
    "author": [
     "Chiu, Camille",
@@ -3351,7 +3330,7 @@
    ],
    "pub": "arXiv e-prints",
    "pubnote": [
-    "18 pages, 12 figures. Submitted to AAS Journals. Comments welcome"
+    "18 pages, 12 figures. Submitted to AAS Journals. Comments welcome; http://arxiv.org/abs/2612.17249"
    ],
    "pubdate": "2026-12-00",
    "title": [
@@ -3380,6 +3359,50 @@
    "pubdate": "2026-12-00",
    "title": [
     "Gaia BH15: an ancient, massive, proto-Milky Way black hole"
+   ],
+   "year": "2026"
+  },
+  {
+   "bibcode": "2026arXiv261215636T",
+   "author": [
+    "Tavangar, Kiyan",
+    "Price-Whelan, Adrian M.",
+    "Chandra, Vedant",
+    "Starkman, Nathaniel",
+    "Nibauer, Jacob",
+    "Johnston, Kathryn V."
+   ],
+   "doctype": "eprint",
+   "page": [
+    "arXiv:2612.15636"
+   ],
+   "pub": "arXiv e-prints",
+   "pubnote": [
+    "Submitted to ApJ Letters. Comments welcome!; http://arxiv.org/abs/2612.15636"
+   ],
+   "pubdate": "2026-12-00",
+   "title": [
+    "A spur enters the fray: a new off-track feature in ATLAS--Aliqa Uma from Gaia DR4 and DES"
+   ],
+   "year": "2026"
+  },
+  {
+   "bibcode": "2026arXiv261218714C",
+   "author": [
+    "Chandra, Vedant",
+    "Dalal, Neal"
+   ],
+   "doctype": "eprint",
+   "page": [
+    "arXiv:2612.18714"
+   ],
+   "pub": "arXiv e-prints",
+   "pubnote": [
+    "13 pages, 6 figures"
+   ],
+   "pubdate": "2026-12-00",
+   "title": [
+    "No Stream in Gaia DR4: Evidence that Ursa Major III/UNIONS 1 Is a Galaxy"
    ],
    "year": "2026"
   }

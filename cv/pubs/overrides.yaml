@@ -52,6 +52,7 @@ journal_overrides:
   2026arXiv261000456C: "The Astrophysical Journal, submitted"    # best DM-detector streams
   2026arXiv260726149S: "The Astrophysical Journal Supplement Series, submitted"    # SDSS DR20
   2026arXiv261217249N: "The Astrophysical Journal, submitted"    # Nibauer phase-space shells
+  2026arXiv261218714C: "The Astrophysical Journal Letters, submitted"    # UMa III / UNIONS 1 is a galaxy
 
 # Force a display year, e.g. when a paper is in press for next volume year.
 year_overrides: {}
