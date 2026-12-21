@@ -35,8 +35,8 @@ const authors = (p: Pub) =>
   <p>Project advisees are highlighted with an asterisk*</p>
 
   {sections.map(({ key, heading }) => (
-    <section id={key}>
-      <h2>{heading}</h2>
+    <details id={key}>
+      <summary><h2>{heading}</h2></summary>
       <ol class="pubs" reversed>
         {(data.sections[key] as Pub[]).map((p) => (
           <li>
@@ -46,6 +46,6 @@ const authors = (p: Pub) =>
           </li>
         ))}
       </ol>
-    </section>
+    </details>
   ))}
 </Base>

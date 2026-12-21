@@ -241,3 +241,19 @@ figure video[data-dark] {
 :root[data-theme="light"] figure video[data-dark] {
   mix-blend-mode: multiply;
 }
+
+/* Publication sections: collapsed, with the browser's own arrow. */
+summary {
+  margin: 1.25rem 0;
+  font-size: 1.3rem;
+  cursor: pointer;
+}
+
+summary h2 {
+  display: inline;
+  margin: 0 0 0 0.2rem;
+}
+
+summary:hover h2 {
+  text-decoration: underline;
+}
