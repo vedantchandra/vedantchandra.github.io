@@ -208,11 +208,6 @@ section {
   clear: both;
 }
 
-/* Keeps bullets clear of a figure floated on the left. */
-section ul {
-  display: flow-root;
-}
-
 figure.float {
   width: 45%;
   margin: 0.35rem 0 1rem;
