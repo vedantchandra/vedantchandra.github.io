@@ -6,21 +6,42 @@ import { Image } from "astro:assets";
 
 interface Props {
   image?: ImageMetadata;
-  video?: string; // path under public/, e.g. "/media/mw_reflex.mp4"
+  // Paths under public/. Dark on pure black, light on pure white: site.css
+  // blends those backgrounds into the page.
+  video?: { dark: string; light: string };
+  href?: string; // makes the whole figure a link
   side?: "left" | "right";
   alt?: string;
   caption?: string;
-  panel?: boolean; // media with its own white background: framed in dark mode
 }
 
-const { image, video, side = "right", alt = "TODO: your text", caption, panel = false } = Astro.props;
+const { image, video, href, side = "right", alt = "TODO: your text", caption } = Astro.props;
+const Wrap = href ? "a" : "div";
 ---
 
-<figure class:list={["float", side, { panel }]}>
-  {image ? (
-    <Image src={image} alt={alt} widths={[400, 800, 1200]} sizes="(max-width: 40rem) 100vw, 20rem" />
-  ) : (
-    <video src={video} aria-label={alt} autoplay muted loop playsinline preload="metadata"></video>
-  )}
+<figure class:list={["float", side]}>
+  <Wrap href={href}>
+    {image && <Image src={image} alt={alt} widths={[400, 800, 1200]} sizes="(max-width: 40rem) 100vw, 20rem" />}
+    {video && (
+      <video data-dark={video.dark} data-light={video.light} aria-label={alt} autoplay muted loop playsinline></video>
+    )}
+  </Wrap>
   {caption && <figcaption set:html={caption} />}
 </figure>
+
+<script>
+  // Load only the current theme's movie; on a theme switch, swap files and
+  // carry on from the same moment.
+  const root = document.documentElement;
+  const videos = document.querySelectorAll<HTMLVideoElement>("video[data-dark]");
+  const load = () => {
+    for (const v of videos) {
+      const t = v.currentTime;
+      v.src = root.dataset.theme === "light" ? v.dataset.light! : v.dataset.dark!;
+      v.addEventListener("loadedmetadata", () => (v.currentTime = t), { once: true });
+      v.play().catch(() => {});
+    }
+  };
+  load();
+  new MutationObserver(load).observe(root, { attributeFilter: ["data-theme"] });
+</script>

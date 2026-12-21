@@ -231,8 +231,13 @@ figure.float.left {
   }
 }
 
-/* White-background media keep their white in dark mode, framed as a panel. */
-:root:not([data-theme="light"]) figure.panel video,
-:root:not([data-theme="light"]) figure.panel img {
-  border-radius: 4px;
+/* Movies come as dark-on-black and light-on-white; blending drops those
+   backgrounds so no box shows. Square, so the text doesn't jump on load. */
+figure video[data-dark] {
+  aspect-ratio: 1;
+  mix-blend-mode: screen;
+}
+
+:root[data-theme="light"] figure video[data-dark] {
+  mix-blend-mode: multiply;
 }
