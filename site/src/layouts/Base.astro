@@ -36,8 +36,8 @@ const nav = [
     <link rel="canonical" href={new URL(path, Astro.site)} />
     <link rel="icon" href="data:," />
     <script is:inline>
-      // Apply a saved choice before first paint, so light pages don't flash dark.
-      if (localStorage.getItem("theme") === "light") document.documentElement.dataset.theme = "light";
+      // Apply a saved choice before first paint, so dark pages don't flash light.
+      if (localStorage.getItem("theme") === "dark") document.documentElement.dataset.theme = "dark";
     </script>
     {analytics && (
       <>
@@ -69,14 +69,14 @@ const nav = [
       // plain text rather than colour emoji.
       const root = document.documentElement;
       const button = document.querySelector(".theme-switch");
-      const show = () => (button.textContent = root.dataset.theme === "light" ? "\u263E\uFE0E" : "\u2600\uFE0E");
+      const show = () => (button.textContent = root.dataset.theme === "dark" ? "\u2600\uFE0E" : "\u263E\uFE0E");
       button.addEventListener("click", () => {
-        if (root.dataset.theme === "light") {
+        if (root.dataset.theme === "dark") {
           delete root.dataset.theme;
           localStorage.removeItem("theme");
         } else {
-          root.dataset.theme = "light";
-          localStorage.setItem("theme", "light");
+          root.dataset.theme = "dark";
+          localStorage.setItem("theme", "dark");
         }
         show();
       });

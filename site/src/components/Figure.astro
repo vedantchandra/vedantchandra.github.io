@@ -37,7 +37,7 @@ const Wrap = href ? "a" : "div";
   const load = () => {
     for (const v of videos) {
       const t = v.currentTime;
-      v.src = root.dataset.theme === "light" ? v.dataset.light! : v.dataset.dark!;
+      v.src = root.dataset.theme === "dark" ? v.dataset.dark! : v.dataset.light!;
       v.addEventListener("loadedmetadata", () => (v.currentTime = t), { once: true });
       v.play().catch(() => {});
     }

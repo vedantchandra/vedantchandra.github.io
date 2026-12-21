@@ -30,9 +30,9 @@
   --measure: 48rem; /* width of the content column on every page */
 }
 
-/* Dark is the default, whatever the visitor's system setting; light applies
-   only when <html data-theme="light">. */
-:root:not([data-theme="light"]) {
+/* Light is the default, whatever the visitor's system setting; dark applies
+   only when <html data-theme="dark">. */
+:root[data-theme="dark"] {
   --text: #e4e4e4;
   --muted: #a3a3a3;
   --bg: #161616;
@@ -244,11 +244,11 @@ figure.float.left {
    backgrounds so no box shows. Square, so the text doesn't jump on load. */
 figure video[data-dark] {
   aspect-ratio: 1;
-  mix-blend-mode: screen;
+  mix-blend-mode: multiply;
 }
 
-:root[data-theme="light"] figure video[data-dark] {
-  mix-blend-mode: multiply;
+:root[data-theme="dark"] figure video[data-dark] {
+  mix-blend-mode: screen;
 }
 
 /* Publication sections: collapsed, with the browser's own arrow. */
