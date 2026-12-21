@@ -213,6 +213,10 @@ figure.float {
   margin: 0.35rem 0 1rem;
 }
 
+figure.float.large {
+  width: 53%;
+}
+
 figure.float.right {
   float: right;
   margin-left: 1.5rem;
