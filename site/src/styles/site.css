@@ -149,10 +149,13 @@ figcaption {
   margin: 0.35rem 0 1rem 1.5rem;
 }
 
-@media (max-width: 30rem) {
+/* Phones: everything in one column. */
+@media (max-width: 40rem) {
   .portrait {
-    width: 7rem;
-    margin-left: 1rem;
+    float: none;
+    display: block;
+    width: 12rem;
+    margin: 0 auto 1rem;
   }
 }
 
@@ -213,10 +216,6 @@ figure.float {
   margin: 0.35rem 0 1rem;
 }
 
-figure.float.large {
-  width: 53%;
-}
-
 figure.float.right {
   float: right;
   margin-left: 1.5rem;
@@ -269,4 +268,32 @@ h1 .beside {
   font-size: 1.1rem;
   font-weight: 400;
   white-space: nowrap;
+}
+
+/* Homepage Research: the list and the image side by side, centred on each
+   other, with full-width text above and below. On phones the page order
+   applies: heading, image, text. */
+.beside-list > figure {
+  margin-bottom: 1rem;
+}
+
+@media (min-width: 40.01rem) {
+  .beside-list {
+    display: grid;
+    grid-template-columns: 1fr 45%;
+    column-gap: 1.5rem;
+    align-items: center;
+  }
+
+  .beside-list > * {
+    grid-column: 1 / -1;
+  }
+
+  .beside-list > ul {
+    grid-area: 3 / 1;
+  }
+
+  .beside-list > figure {
+    grid-area: 3 / 2;
+  }
 }
