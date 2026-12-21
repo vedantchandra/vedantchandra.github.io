@@ -27,7 +27,7 @@
   --bg: #ffffff;
   --link: #1d5ea8;
   --rule: #dcdcdc;
-  --measure: 42rem;
+  --measure: 48rem; /* width of the content column on every page */
 }
 
 /* Dark is the default, whatever the visitor's system setting; light applies
@@ -204,6 +204,12 @@ figcaption {
    alternating. Sections contain their float so it never spills into the
    next heading. Below 40rem they stack full width above the text. */
 section {
+  display: flow-root;
+  clear: both;
+}
+
+/* Keeps bullets clear of a figure floated on the left. */
+section ul {
   display: flow-root;
 }
 

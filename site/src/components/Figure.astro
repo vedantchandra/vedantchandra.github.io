@@ -21,7 +21,7 @@ const Wrap = href ? "a" : "div";
 
 <figure class:list={["float", side]}>
   <Wrap href={href}>
-    {image && <Image src={image} alt={alt} widths={[400, 800, 1200]} sizes="(max-width: 40rem) 100vw, 20rem" />}
+    {image && <Image src={image} alt={alt} widths={[400, 800, 1200]} sizes="(max-width: 40rem) 100vw, 22rem" />}
     {video && (
       <video data-dark={video.dark} data-light={video.light} aria-label={alt} autoplay muted loop playsinline></video>
     )}
