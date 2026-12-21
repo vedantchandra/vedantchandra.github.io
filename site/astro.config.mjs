@@ -4,6 +4,9 @@ import { defineConfig } from "astro/config";
 
 export default defineConfig({
   site: "https://vedantchandra.com",
+  // research.html rather than research/index.html: GitHub Pages then serves
+  // /research directly, the address the site has always used.
+  build: { format: "file" },
   // Compression drops the space where a source line break meets a link
   // ("Fellowat the"), so prose would have to be one long line per paragraph.
   compressHTML: false,

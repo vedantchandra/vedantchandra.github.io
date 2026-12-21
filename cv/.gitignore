@@ -1,4 +1,4 @@
-# LaTeX build artefacts. The tracked CV artefact is ../assets/cv.pdf.
+# LaTeX build artefacts. The tracked CV artefact is ../site/public/assets/cv.pdf.
 *.aux
 *.log
 *.out

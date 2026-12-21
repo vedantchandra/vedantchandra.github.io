@@ -6,18 +6,23 @@ interface Props {
   description?: string;
 }
 
-// No default description: the old one in _config.yml was AI-written, and all
-// visitor-facing text here must be Vedant's own (see CLAUDE.md).
+// No default description: all visitor-facing text must be Vedant's own (see
+// CLAUDE.md), so a page has one only if it passes one.
 const { title, description } = Astro.props;
 
 const pageTitle = title ? `${title} — Vedant Chandra` : "Vedant Chandra";
-const path = Astro.url.pathname.replace(/\/$/, "") || "/";
+// Pages are built as research.html etc. (astro.config.mjs), served at /research.
+const path = Astro.url.pathname.replace(/(\/index)?\.html$|\/$/, "") || "/";
+const Name = path === "/" ? "h1" : "div"; // the homepage has no other title
+
+// Set by GitHub Actions, so local previews never count as visits.
+const analytics = process.env.GITHUB_ACTIONS ? "G-XX2JYW4JXH" : undefined;
 
 const nav = [
   { href: "/", label: "About" },
   { href: "/research", label: "Research" },
   { href: "/publications", label: "Publications" },
-  { href: "https://vedantchandra.com/assets/cv.pdf", label: "CV" },
+  { href: "/assets/cv.pdf", label: "CV" },
 ];
 ---
 
@@ -28,20 +33,32 @@ const nav = [
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{pageTitle}</title>
     {description && <meta name="description" content={description} />}
+    <link rel="canonical" href={new URL(path, Astro.site)} />
     <link rel="icon" href="data:," />
     <script is:inline>
       // Apply a saved choice before first paint, so light pages don't flash dark.
       if (localStorage.getItem("theme") === "light") document.documentElement.dataset.theme = "light";
     </script>
+    {analytics && (
+      <>
+        <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${analytics}`}></script>
+        <script is:inline define:vars={{ analytics }}>
+          window.dataLayer = window.dataLayer || [];
+          function gtag() { dataLayer.push(arguments); }
+          gtag("js", new Date());
+          gtag("config", analytics);
+        </script>
+      </>
+    )}
   </head>
   <body>
     <header class="site-header">
-      <a class="site-name" href="/">Vedant Chandra</a>
+      <Name class="site-name"><a href="/">Vedant Chandra</a></Name>
       <nav>
         {nav.map(({ href, label }) => (
           <a href={href} aria-current={href === path ? "page" : undefined}>{label}</a>
         ))}
-        <button class="theme-switch" type="button" aria-label="TODO: your text"></button>
+        <button class="theme-switch" type="button" aria-label="Switch theme"></button>
       </nav>
     </header>
     <main>

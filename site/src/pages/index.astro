@@ -1,12 +1,13 @@
 ---
-// Text ported verbatim from the Jekyll index.md.
+// All text is Vedant's own, the description included (it is what search
+// engines showed for the old site).
 import { Image } from "astro:assets";
 import Base from "../layouts/Base.astro";
 import headshot from "../assets/headshot_2026.jpg";
 import mss from "../assets/mss_illustration.jpg";
 ---
 
-<Base>
+<Base description="Massachusetts Institute of Technology">
   <h2 id="about">About Me</h2>
 
   <Image class="portrait" src={headshot} alt="Vedant Chandra" widths={[152, 304]} sizes="9.5rem" />
@@ -28,7 +29,7 @@ import mss from "../assets/mss_illustration.jpg";
     <figure>
       <Image
         src={mss}
-        alt="TODO: your text"
+        alt="Magellanic Stellar Stream"
         widths={[400, 800, 1200]}
         sizes="(max-width: 40rem) 100vw, 22rem"
       />
@@ -51,7 +52,7 @@ import mss from "../assets/mss_illustration.jpg";
       In practical terms, I primarily seek answers to these questions by designing, conducting, and analyzing stellar
       spectroscopic surveys, from instrumentation to astrophysics. You can find an overview of my work on my
       <a href="/research">research page</a>, my <a href="/publications">publications page</a>, and my
-      <a href="https://vedantchandra.com/assets/cv.pdf">CV</a>.
+      <a href="/assets/cv.pdf">CV</a>.
     </p>
   </section>
 

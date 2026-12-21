@@ -1,7 +1,6 @@
 ---
-// Section headings are Vedant's (2026-12-14). Paragraphs are ported verbatim
-// from the Jekyll research.md; anything still to be written is a visible
-// TODO. Figures are added one at a time with <Figure> as Vedant picks them,
+// All text is Vedant's own; anything still to be written is a visible TODO
+// (which also stops a deploy, see .github/workflows/deploy.yml). Figures are added one at a time with <Figure> as Vedant picks them,
 // alternating right/left down the page.
 import Base from "../layouts/Base.astro";
 import Figure from "../components/Figure.astro";
@@ -24,6 +23,7 @@ import viaFps from "../assets/via_fps.png";
     <Figure
       video={{ dark: "/media/mw_reflex_dark.mp4", light: "/media/mw_reflex_light.mp4" }}
       href="https://arxiv.org/abs/2406.01676"
+      alt="Reflex motion of the Milky Way"
       side="right"
     />
     <p>
@@ -41,7 +41,7 @@ import viaFps from "../assets/via_fps.png";
 
   <section id="instrumentation">
     <h2>Spectroscopic Instrumentation</h2>
-    <Figure image={viaFps} side="left" />
+    <Figure image={viaFps} alt="Via fiber positioner" side="left" />
     <p>
       The <a href="https://via-project.org/">Via Project</a> is constructing twin high-resolution multi-object
       spectrographs for two of the largest telescopes in the world – the Magellan Clay in Chile and the MMT in Arizona –

@@ -8,9 +8,8 @@ GEN  := generated/pubs-lead.tex generated/pubs-colead.tex \
 LOG  := chandra_cv.log
 CFG  := $(wildcard config/*.tex config/*.sty)
 
-# Where the Jekyll site serves the CV from. Relative, so the whole cv/
-# directory stays movable.
-SITE_PDF := ../assets/cv.pdf
+# The copy the website serves, at vedantchandra.com/assets/cv.pdf.
+SITE_PDF := ../site/public/assets/cv.pdf
 
 # Refresh publications from ADS, rebuild, and update the copy the site serves.
 all: pubs pdf publish
@@ -44,7 +43,7 @@ $(PDF): $(TEX) $(GEN) $(CFG)
 	@pdfinfo $(PDF) | grep -E '^(Pages|Page size)'
 
 # Overwrite the PDF the website serves. Runs check first: a CV with a
-# dropped font or a LaTeX error should never reach assets/.
+# dropped font or a LaTeX error should never reach the website.
 publish: check
 	@test -d $(dir $(SITE_PDF)) || { \
 	  echo "no $(dir $(SITE_PDF)) -- is cv/ still inside the website repo?"; \

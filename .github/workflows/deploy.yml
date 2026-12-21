@@ -1,0 +1,59 @@
+# Builds the Astro site in site/ and publishes it to vedantchandra.com.
+# A push to master goes live; a pull request is only built, as a check.
+# If a build fails, the site that is already live stays up.
+name: Deploy site
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+      - run: npm ci
+        working-directory: site
+      - run: npm run build
+        working-directory: site
+      - name: Check the essentials are there
+        working-directory: site/dist
+        run: |
+          for f in index.html research.html publications.html robots.txt \
+                   assets/cv.pdf assets/private/dissertation.pdf; do
+            test -s "$f" || { echo "missing: $f"; exit 1; }
+          done
+          if grep -l 'TODO' *.html; then echo "unfinished text above"; exit 1; fi
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site/dist
+
+  deploy:
+    if: github.ref == 'refs/heads/master'
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

@@ -80,8 +80,13 @@ a {
 }
 
 .site-name {
+  margin: 0;
   font-size: 1.9rem;
   font-weight: 600;
+  line-height: inherit;
+}
+
+.site-name a {
   color: var(--text);
   text-decoration: none;
 }

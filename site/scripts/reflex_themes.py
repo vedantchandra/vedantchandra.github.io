@@ -2,7 +2,7 @@
 
     python3 site/scripts/reflex_themes.py      # needs numpy + ffmpeg
 
-Source is assets/vreflex.mp4, the only copy of the final render (the frames
+Source is site/public/assets/vreflex.mp4, the only copy of the final render (the frames
 left in 06_mage/02_reflex/3dmovie are an earlier star selection). The dark
 version flips lightness and keeps hue, so the diverging velocity colours still
 fade to the background at zero and stand out at the extremes. Backgrounds are
@@ -14,7 +14,7 @@ from pathlib import Path
 import numpy as np
 
 ROOT = Path(__file__).resolve().parents[2]
-SRC = ROOT / "assets" / "vreflex.mp4"
+SRC = ROOT / "site" / "public" / "assets" / "vreflex.mp4"
 OUT = ROOT / "site" / "public" / "media"
 N = 1080      # output size in pixels, ~3x the displayed width
 WHITE = 252.  # the source's "white" decodes to 253
