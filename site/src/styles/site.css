@@ -257,3 +257,11 @@ summary h2 {
 summary:hover h2 {
   text-decoration: underline;
 }
+
+/* Small link on the same line as a page heading. */
+h1 .beside {
+  margin-left: 0.5rem;
+  font-size: 1.1rem;
+  font-weight: 400;
+  white-space: nowrap;
+}

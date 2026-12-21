@@ -26,11 +26,10 @@ const authors = (p: Pub) =>
 ---
 
 <Base title="Publications">
-  <h1>Publications</h1>
+  <h1>Publications <a class="beside" href={data.library}>SciX Library</a></h1>
 
   <p>
     {total} publications, {lead} as lead author, {colead} as second/supervising author; <i>h</i>-index = {hindex}
-    (<a href={data.library}>SciX Library</a>)
   </p>
   <p>Project advisees are highlighted with an asterisk*</p>
 
