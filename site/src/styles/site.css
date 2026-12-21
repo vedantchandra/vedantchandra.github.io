@@ -63,8 +63,13 @@ body {
 
 a {
   color: var(--link);
+  text-decoration: none; /* links show by colour, underlined only on hover */
   text-decoration-thickness: 1px;
   text-underline-offset: 0.15em;
+}
+
+a:hover {
+  text-decoration-line: underline;
 }
 
 .site-header {
@@ -99,12 +104,12 @@ a {
 
 .site-header nav a {
   color: var(--text);
-  text-decoration: none;
 }
 
 .site-header nav a:hover,
 .site-header nav a[aria-current="page"] {
-  text-decoration: underline;
+  color: var(--link);
+  text-decoration: none;
 }
 
 main {
